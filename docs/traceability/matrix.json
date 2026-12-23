@@ -1,0 +1,2426 @@
+{
+ "fr": [
+  [
+   "FR-001",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải cho phép nhân viên điều phối tạo hồ sơ đơn hàng vận tải mới và ghi nhận ngày tiếp nhận, người tiếp nhận cùng nguồn yêu cầu vận chuyển.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-002",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải cho phép nhập thông tin khách hàng gồm tên cá nhân/doanh nghiệp, số điện thoại, email và địa chỉ liên hệ để liên kết khách hàng với đơn hàng; cho phép nhập thông tin hàng hóa gồm tên hàng, loại hàng, số lượng, trọng lượng, thể tích và kích thước kiện hàng phục vụ việc xác định nhu cầu vận chuyển; cho phép nhập địa chỉ điểm lấy hàng và điểm giao hàng của đơn hàng, bao gồm thông tin địa chỉ chi tiết và tỉnh/thành phố; cho phép nhập thời gian dự kiến lấy hàng và thời gian dự kiến giao hàng, bao gồm ngày giờ hoặc khoảng thời gian khách hàng yêu cầu. Hệ thống phải cho phép nhập loại/kích thước container và khoảng thời gian cho phép lấy hàng, giao hàng (từ – đến). Hệ thống phải cho phép nhập mức ưu tiên xử lý của đơn, các khoản thu khác ngoài giá cước (nếu có) và thời gian phục vụ (bốc, dỡ) dự kiến tại điểm lấy và điểm giao.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-003",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải cho phép nhập các yêu cầu vận chuyển đặc biệt như loại phương tiện mong muốn, điều kiện bảo quản, yêu cầu xếp dỡ, hàng dễ vỡ hoặc yêu cầu xử lý riêng.",
+   "Đã có",
+   "Điều kiện bảo quản, hàng dễ vỡ, yêu cầu xếp dỡ/xử lý riêng, loại xe mong muốn; bảo quản lạnh và loại xe được áp dụng khi phân công thủ công và khi tối ưu [đã kiểm thử tự động]",
+   "Đã xong",
+   "tạo đơn có yêu cầu đặc biệt; đơn lưu đủ yêu cầu đặc biệt; điều kiện bảo quản sai bị từ chối; đơn yêu cầu bảo quản lạnh không xếp được vào xe không có thùng lạnh; đơn yêu cầu loại xe khác bị chặn khi phân công"
+  ],
+  [
+   "FR-004",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải cho phép nhập giá cước vận chuyển đã thỏa thuận hoặc doanh thu dự kiến của đơn hàng để phục vụ việc đánh giá hiệu quả kinh tế ở các hệ chức năng tiếp theo. Hệ thống phải cho phép ghi nhận thêm các khoản thu khác ngoài giá cước vận chuyển (nếu có).",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-005",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Trung bình",
+   "Hệ thống phải cho phép nhập ghi chú và tài liệu liên quan đến đơn hàng, chẳng hạn hướng dẫn giao nhận, yêu cầu chứng từ hoặc thông tin bổ sung của khách hàng.",
+   "Đã có",
+   "Ghi chú và tài liệu đính kèm (ảnh/PDF/Word/Excel ≤10 MB, kiểm tra nội dung thực), tải về, xóa, ghi nhật ký [đã kiểm thử tự động]",
+   "Đã xong",
+   "đính kèm tài liệu PDF vào đơn; đính kèm tệp Word (.docx); tệp thực thi giả dạng .pdf bị từ chối; tệp quá 10 MB bị từ chối; danh sách tài liệu đính kèm; tải tài liệu về đúng nội dung; xóa tài liệu đính kèm"
+  ],
+  [
+   "FR-006",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống cho phép đánh dấu khách hàng ngừng giao dịch; khách hàng ngừng giao dịch không được chọn khi tạo đơn mới nhưng dữ liệu và lịch sử đơn được giữ nguyên.",
+   "Đã có",
+   "Khách ngừng giao dịch bị chặn tạo đơn mới và ẩn khỏi danh sách chọn; dữ liệu và lịch sử đơn được giữ [đã kiểm thử tự động]",
+   "Đã xong",
+   "đánh dấu khách hàng ngừng giao dịch; khách ngừng giao dịch không được tạo đơn mới; khách ngừng giao dịch không còn trong danh sách chọn khi tạo đơn; dữ liệu khách ngừng giao dịch vẫn được giữ"
+  ],
+  [
+   "FR-007",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải kiểm tra các trường thông tin bắt buộc của đơn hàng trước khi cho phép lưu, bao gồm thông tin khách hàng, hàng hóa, điểm lấy hàng, điểm giao hàng và thời gian vận chuyển; kiểm tra tính hợp lệ của dữ liệu nhập vào, bao gồm định dạng số điện thoại, email, giá trị trọng lượng, thể tích, số lượng và định dạng ngày giờ; tính logic giữa các thông tin vận chuyển, chẳng hạn thời gian giao hàng không được sớm hơn thời gian lấy hàng và điểm lấy hàng không được để trống hoặc trùng điểm giao hàng khi nghiệp vụ không cho phép. Hệ thống phải kiểm tra đơn vị tính (khối lượng, thể tích) và, đối với vận tải container, loại/kích thước container.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-008",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải tự động tạo mã đơn hàng duy nhất cho mỗi đơn hàng hợp lệ nhằm phục vụ việc nhận diện, tra cứu và liên kết dữ liệu giữa các hệ chức năng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-009",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải lưu thông tin đơn hàng hợp lệ vào cơ sở dữ liệu và gán trạng thái ban đầu là \"Chờ phân công\" sau khi đơn hàng được tiếp nhận thành công. Hệ thống phải quản lý việc thay đổi trạng thái đơn hàng theo vòng đời thống nhất và ma trận chuyển trạng thái hợp lệ tại Phụ lục A (xem FR-129, FR-131).",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-010",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải cho phép người dùng có thẩm quyền cập nhật thông tin đơn hàng và lưu lại nội dung thay đổi, người thực hiện và thời điểm cập nhật.",
+   "Đã có",
+   "Sửa đơn có phân quyền; ghi từng trường cũ/mới, người sửa, thời điểm; lịch sử chỉ ghi thêm; đơn đã vào kế hoạch bị khóa các trường ảnh hưởng kế hoạch [đã kiểm thử tự động]",
+   "Đã xong",
+   "sửa đơn: ghi nhận 3 thay đổi; lịch sử thay đổi có giá trị cũ/mới; đơn đã vào kế hoạch: không sửa được khối lượng; tài xế không có quyền sửa đơn"
+  ],
+  [
+   "FR-011",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Trung bình",
+   "Hệ thống phải cho phép người dùng có thẩm quyền hủy đơn hàng chưa hoàn thành, đồng thời ghi nhận lý do hủy, người thực hiện và thời điểm hủy. Khi hủy đơn đang thuộc chuyến xe hoặc phương án vận chuyển, hệ thống phải giải phóng đơn khỏi chuyến/phương án đó và thông báo cho điều phối viên.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-012",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải hiển thị danh sách đơn hàng vận tải với các thông tin cơ bản gồm mã đơn hàng, khách hàng, điểm lấy hàng, điểm giao hàng, ngày tiếp nhận và trạng thái hiện tại; cho phép người dùng tra cứu và lọc đơn hàng theo mã đơn, tên khách hàng, khoảng thời gian, trạng thái, tỉnh/thành phố lấy hàng và tỉnh/thành phố giao hàng",
+   "Đã có",
+   "Danh sách đơn có phân trang, sắp xếp theo cột, lọc theo trạng thái/khách hàng/ưu tiên/ngày và tìm kiếm [đã kiểm thử tự động]",
+   "Đã xong",
+   "phân trang đơn hàng: trả đúng số dòng và tổng; sắp xếp theo khối lượng tăng/giảm đúng thứ tự; lọc kết hợp tìm kiếm trong phân trang"
+  ],
+  [
+   "FR-013",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải hiển thị thông tin chi tiết của một đơn hàng, bao gồm thông tin khách hàng, hàng hóa, địa điểm, thời gian, yêu cầu vận chuyển, giá cước, ghi chú và lịch sử cập nhật.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-014",
+   "1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "Cao",
+   "Hệ thống phải cung cấp danh sách các đơn hàng đang ở trạng thái chờ phân công, kèm thông tin về hàng hóa, điểm lấy/giao và thời gian yêu cầu để làm dữ liệu đầu vào cho các hệ lập kế hoạch và ghép đơn.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-015",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải cho phép nhân viên quản lý đội xe tạo hồ sơ phương tiện mới, bao gồm mã phương tiện, biển số, loại xe và thông tin nhận diện phương tiện; cho phép nhập thông số kỹ thuật của phương tiện, bao gồm tải trọng tối đa, thể tích thùng xe, chiều dài, chiều rộng và chiều cao thùng xe; cho phép nhập các đặc tính vận hành của phương tiện, bao gồm loại hàng có thể chuyên chở, mức tiêu hao nhiên liệu dự kiến và chi phí vận hành trên mỗi kilomet. Hệ thống phải cho phép nhập định mức chi phí trên mỗi km riêng của phương tiện (nếu có) và các năng lực/thiết bị đặc thù của xe (ví dụ thùng lạnh, thiết bị nâng hạ).",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-016",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải cho phép nhập hồ sơ tài xế, bao gồm mã tài xế, họ tên, số điện thoại, địa chỉ liên hệ và thông tin nhận diện cần thiết.Hệ thống phải cho phép nhập thông tin giấy phép lái xe của tài xế, bao gồm số giấy phép, hạng giấy phép và ngày hết hạn. Hồ sơ tài xế gồm cả số định danh cá nhân và có thể liên kết với tài khoản đăng nhập nếu tài xế tự cập nhật trạng thái.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-017",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải cho phép nhập lịch làm việc, thời gian nghỉ và khoảng thời gian tài xế có thể tham gia vận tải. Lịch làm việc và nghỉ được ghi nhận theo ngày và theo ca (cả ngày, sáng, chiều, đêm) kèm giờ bắt đầu, giờ kết thúc.",
+   "Đã có",
+   "Lịch làm việc/nghỉ theo khoảng thời gian; chặn phân công trong ngày nghỉ [đã kiểm thử tự động]",
+   "Đã xong",
+   "đội xe đăng ký ngày nghỉ cho tài xế; lập chuyến vào ngày tài xế nghỉ bị chặn"
+  ],
+  [
+   "FR-018",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Trung bình",
+   "Hệ thống phải cho phép nhập thông tin bảo dưỡng, sửa chữa phương tiện, bao gồm ngày thực hiện, nội dung bảo dưỡng, thời gian dự kiến hoàn thành và thời điểm bảo dưỡng tiếp theo.",
+   "Đã có",
+   "Đăng ký, hoàn tất bảo dưỡng; xe bảo dưỡng bị chặn phân công [đã kiểm thử tự động]",
+   "Đã xong",
+   "đăng ký bảo dưỡng xe; lập chuyến khi xe đang bảo dưỡng bị chặn; hoàn tất bảo dưỡng"
+  ],
+  [
+   "FR-019",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải kiểm tra tính đầy đủ của hồ sơ phương tiện trước khi lưu, bao gồm mã xe, biển số, loại xe, tải trọng và các thông số kỹ thuật bắt buộc; kiểm tra tính hợp lệ của thông tin phương tiện, bao gồm tính duy nhất của biển số, giá trị tải trọng, thể tích và kích thước thùng xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-020",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải kiểm tra tính đầy đủ và hợp lệ của hồ sơ tài xế, bao gồm thông tin cá nhân, số giấy phép, hạng giấy phép và ngày hết hạn. ",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-021",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải đối chiếu hạng giấy phép lái xe với loại phương tiện mà tài xế được phép điều khiển, đồng thời xác định giấy phép còn hiệu lực hay đã hết hạn.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-022",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải cho phép cập nhật tình trạng hoạt động của phương tiện theo các trạng thái như sẵn sàng, đang thực hiện chuyến, đang bảo dưỡng, hư hỏng hoặc ngừng hoạt động.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-023",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải xác định khả năng sẵn sàng của tài xế dựa trên lịch làm việc, thời gian nghỉ và các khoảng thời gian đã được ghi nhận là bận.  Hệ thống phải cập nhật trạng thái hồ sơ tài xế theo các trạng thái như sẵn sàng, đang thực hiện chuyến, nghỉ phép, tạm ngừng hoạt động hoặc không đủ điều kiện lái xe.",
+   "Đã có",
+   "Sẵn sàng của tài xế xác định từ lịch nghỉ, chuyến đã gán và giờ làm việc/nghỉ bắt buộc [đã kiểm thử tự động]",
+   "Đã xong",
+   "đội xe đăng ký ngày nghỉ cho tài xế; lập chuyến vào ngày tài xế nghỉ bị chặn; kế hoạch chuyến dài không vi phạm giờ làm việc"
+  ],
+  [
+   "FR-024",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Trung bình",
+   "Hệ thống phải ghi nhận lịch sử bảo dưỡng, sửa chữa và cập nhật thời gian xe dự kiến có thể hoạt động trở lại sau khi bảo dưỡng.",
+   "Đã có",
+   "Lưu lịch sử và thời điểm xe hoạt động trở lại; cảnh báo đến hạn [đã kiểm thử tự động]",
+   "Đã xong",
+   "đăng ký bảo dưỡng xe; danh sách xe sắp đến hạn bảo dưỡng; hoàn tất bảo dưỡng"
+  ],
+  [
+   "FR-025",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải hiển thị danh sách phương tiện cùng các thông tin cơ bản gồm mã xe, biển số, loại xe, tải trọng tối đa, thể tích thùng xe và tình trạng hoạt động; cho phép tra cứu và lọc phương tiện theo loại xe, tải trọng, thể tích, loại hàng phù hợp và tình trạng hoạt động.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-026",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải hiển thị danh sách tài xế cùng thông tin cơ bản gồm mã tài xế, họ tên, hạng giấy phép, thời hạn giấy phép và tình trạng hoạt động.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-027",
+   "2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "Cao",
+   "Hệ thống phải cung cấp danh sách phương tiện và tài xế đủ điều kiện, có khả năng sẵn sàng trong khoảng thời gian được yêu cầu để làm dữ liệu đầu vào cho các hệ lập kế hoạch và tối ưu vận tải.",
+   "Đã có",
+   "Danh sách xe/tài xế đủ điều kiện theo khoảng thời gian: trạng thái, bảo dưỡng, lịch nghỉ, chuyến trùng, quỹ giờ tuần, GPLX, tải trọng/năng lực; loại kèm lý do [đã kiểm thử tự động]",
+   "Đã xong",
+   "đủ điều kiện: xe/tài xế đã có chuyến trùng thời gian bị loại kèm lý do; đủ điều kiện: có xe và tài xế còn rảnh; đủ điều kiện: tài xế nghỉ phép bị loại; đủ điều kiện: xe đang bảo dưỡng bị loại; đủ điều kiện: lọc theo tải trọng yêu cầu"
+  ],
+  [
+   "FR-028",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống tiếp nhận danh sách đơn hàng hợp lệ đang chờ lập kế hoạch, bao gồm mã đơn, thông tin hàng hóa, địa điểm lấy và giao hàng, thời gian yêu cầu; tiếp nhận thông tin tọa độ hoặc địa chỉ lấy hàng và giao hàng của từng đơn hàng; tiếp nhận thông tin khối lượng, thể tích, loại hàng hóa và yêu cầu vận chuyển đặc biệt của đơn hàng. ",
+   "Một phần",
+   "Nhập thủ công qua form lập chuyến",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-029",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống tiếp nhận danh sách phương tiện có khả năng sẵn sàng hoạt động, bao gồm tải trọng, thể tích, loại xe và tình trạng phương tiện; tiếp nhận thông tin tài xế, bao gồm hạng giấy phép lái xe, thời hạn giấy phép, lịch làm việc và tình trạng sẵn sàng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-030",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống tiếp nhận thời điểm bắt đầu lập kế hoạch, địa điểm xuất phát và địa điểm kết thúc dự kiến của phương tiện; tiếp nhận các điều kiện lập kế hoạch do người điều phối thiết lập, bao gồm giới hạn thời gian vận chuyển, thời gian làm việc của tài xế và các yêu cầu ưu tiên.",
+   "Một phần",
+   "Nhập thủ công",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-031",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu bản đồ và mạng lưới đường bộ từ nguồn bản đồ được tích hợp để xác định vị trí và kết nối giữa các địa điểm.",
+   "Một phần",
+   "OSRM và Haversine; chưa bản đồ mạng lưới",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-032",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống kiểm tra tính hợp lệ của đơn hàng trước khi đưa vào lập kế hoạch, loại trừ đơn hàng đã hủy, đã phân công hoặc thiếu thông tin bắt buộc.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-033",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống kiểm tra điều kiện phương tiện, bao gồm tải trọng, thể tích, loại hàng hóa được phép vận chuyển và tình trạng hoạt động; kiểm tra điều kiện tài xế, bao gồm hạng giấy phép, thời hạn giấy phép, lịch làm việc và khả năng đáp ứng thời gian vận chuyển.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-034",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống kiểm tra tính đầy đủ và hợp lệ của địa điểm xuất phát, địa điểm kết thúc, thời gian bắt đầu và các điều kiện lập kế hoạch.",
+   "Một phần",
+   "Kiểm tra cơ bản",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-035",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống chuyển đổi địa chỉ thành tọa độ địa lý hoặc xác định tọa độ tương ứng với các địa điểm lấy và giao hàng. Hệ thống phải chuẩn hóa địa chỉ trước khi xác định tọa độ và cảnh báo khi địa chỉ không xác định được tọa độ.",
+   "Một phần",
+   "Chuẩn hóa địa chỉ, tra danh mục, ước lượng mức tỉnh/thành kèm cảnh báo; dịch vụ geocoding mức địa chỉ (GEOCODER_URL, tương thích Nominatim) đã viết nhưng chưa kiểm thử với dịch vụ thật [đã kiểm thử tự động]",
+   "G3 Tối ưu thuật toán",
+   "geocoding: địa chỉ được chuẩn hóa và xác định tỉnh/thành; geocoding: độ chính xác thấp luôn kèm cảnh báo; geocoding: địa chỉ đã có trong danh mục; geocoding: khai triển viết tắt; geocoding: địa chỉ không nhận ra tỉnh/thành bị cảnh báo; thêm địa điểm không nhập tọa độ"
+  ],
+  [
+   "FR-036",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống xây dựng ma trận khoảng cách và thời gian di chuyển giữa các địa điểm dựa trên mạng lưới đường bộ.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-037",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống xác định phương tiện và tài xế phù hợp với từng đơn hàng dựa trên tải trọng, thể tích, loại hàng hóa, giấy phép và tình trạng sẵn sàng.",
+   "Một phần",
+   "Ghép xe–tài xế theo tải trọng, thể tích, năng lực loại hàng, hạng GPLX, sẵn sàng, bảo dưỡng, chuyến trùng; kiểm thử riêng cho hạng GPLX và năng lực loại hàng chưa có bước độc lập [đã kiểm thử tự động]",
+   "G3 Tối ưu thuật toán",
+   "đội xe lớn: phương án dùng nhiều xe; solver: ràng buộc xe: đơn quá tải không vào xe nhỏ; tối đa số đơn/xe; quản lý xác nhận phương án => tạo chuyến cho từng xe"
+  ],
+  [
+   "FR-038",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống phân bổ các đơn hàng cho phương tiện, đảm bảo mỗi đơn hàng chỉ được phân bổ cho một phương án vận chuyển đã xác nhận.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-039",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống xác định thứ tự các điểm lấy hàng và giao hàng, đảm bảo điểm lấy hàng của đơn phải được thực hiện trước điểm giao hàng tương ứng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-040",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống tối ưu thứ tự di chuyển và phân bổ đơn hàng nhằm giảm tổng quãng đường hoặc thời gian di chuyển của các phương tiện, đồng thời thỏa mãn các ràng buộc vận chuyển.",
+   "Đã có",
+   "ALNS (Ropke & Pisinger 2006): tối ưu đồng thời phân bổ đơn–xe và thứ tự điểm dừng, mục tiêu chọn được (lợi nhuận/chi phí/quãng đường/thời gian); đạt tối ưu tuyệt đối trên bài nhỏ, cải thiện ~35% so với nghiệm đầu ở 50 đơn/10 xe [đã kiểm thử tự động]",
+   "Đã xong",
+   "solver: ALNS đạt tối ưu tuyệt đối trên 20 bài toán nhỏ (1 xe, 3 đơn); solver: ALNS cải thiện nghiệm dựng đầu; solver: 50 đơn / 10 xe: phục vụ đủ và cải thiện so với nghiệm đầu; đội xe lớn: phương án dùng nhiều xe"
+  ],
+  [
+   "FR-041",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống kiểm tra các ràng buộc của phương án, bao gồm tải trọng, thể tích, thời gian lấy/giao hàng, thời gian làm việc của tài xế và tính tương thích của hàng hóa.",
+   "Một phần",
+   "Kiểm tra tải trọng, giờ làm việc, lịch nghỉ, bảo dưỡng; kiểm tra thể tích/tương thích loại hàng chưa có bước kiểm thử riêng [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "vượt tải trọng bị chặn (2800+4200>5000); kế hoạch chuyến dài không vi phạm giờ làm việc; lập chuyến vào ngày tài xế nghỉ bị chặn"
+  ],
+  [
+   "FR-042",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Trung bình",
+   "Hệ thống cho phép người điều phối điều chỉnh phương án đề xuất, bao gồm thay đổi phương tiện, tài xế, đơn hàng hoặc thứ tự điểm dừng; sau điều chỉnh, hệ thống phải kiểm tra lại các ràng buộc.",
+   "Một phần",
+   "Điều chỉnh giờ giao và thứ tự điểm dừng; đổi xe/tài xế/đơn trước khi duyệt phương án thuộc G3 [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "điều phối đề xuất đổi giờ giao; quản lý duyệt điều chỉnh; đổi thứ tự với danh sách sai bị chặn"
+  ],
+  [
+   "FR-043",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống lưu phương án vận chuyển sau khi được người điều phối xác nhận và ghi nhận người xác nhận, thời điểm xác nhận.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-044",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống lưu và tái sử dụng khoảng cách, thời gian di chuyển đã tính giữa hai địa điểm để giảm số lần gọi dịch vụ bản đồ, ghi nhận nguồn và thời điểm tính.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-045",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống hiển thị danh sách đơn hàng được phân bổ cho từng phương tiện trong phương án vận chuyển; hiển thị thông tin phương tiện và tài xế được đề xuất cho từng tuyến vận chuyển.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-046",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống hiển thị thứ tự các điểm lấy hàng, giao hàng và tuyến đường tương ứng trên bản đồ.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-047",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống cung cấp tổng quãng đường, thời gian di chuyển dự kiến và thời gian đến dự kiến tại các điểm dừng của từng phương tiện; hiển thị mức sử dụng tải trọng và thể tích của phương tiện sau khi được phân bổ đơn hàng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-048",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống hiển thị danh sách đơn hàng chưa được phân bổ và nguyên nhân, chẳng hạn không có phương tiện phù hợp, vượt tải trọng hoặc không đáp ứng thời gian giao nhận.",
+   "Đã có",
+   "Danh sách đơn chưa gán và nguyên nhân (không có xe phù hợp / không kịp khung giờ) [đã kiểm thử tự động]",
+   "Đã xong",
+   "đơn chưa gán được hiển thị kèm nguyên nhân; đội xe lớn: phương án dùng nhiều xe"
+  ],
+  [
+   "FR-049",
+   "3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "Cao",
+   "Hệ thống cung cấp kế hoạch chiều đi đã xác nhận, bao gồm phương tiện, tài xế, danh sách đơn hàng, điểm giao cuối cùng và thời gian dự kiến hoàn thành",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-050",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận kế hoạch chiều đi đã xác nhận, bao gồm mã chuyến, phương tiện, tài xế, điểm giao cuối cùng và thời gian dự kiến hoàn thành.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-051",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin năng lực phương tiện, bao gồm tải trọng, thể tích, loại xe và các điều kiện vận chuyển ; tiếp nhận thông tin về tải trọng và thể tích còn khả dụng sau khi hoàn thành giao hàng chiều đi, bao gồm hàng hóa hoặc thiết bị còn lưu trên xe nếu có.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-052",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận điểm kết thúc hành trình chiều về dự kiến, chẳng hạn bãi xe, kho hoặc địa điểm tập kết của doanh nghiệp; tiếp nhận phạm vi tìm kiếm đơn hàng do người điều phối thiết lập, bao gồm bán kính tìm kiếm hoặc hành lang địa lý quanh tuyến đường quay về. Người điều phối cũng thiết lập chiều rộng hành lang, thời gian vận hành tối đa của chuyến và của tài xế, số đơn tối đa mỗi chuyến, mục tiêu tối ưu (lợi nhuận, quãng đường hoặc thời gian), việc cho phép hay không nhiều phương tiện, và danh sách đơn bắt buộc phải có trong phương án; mỗi lần lập kế hoạch được lưu cùng các điều kiện đã sử dụng.",
+   "Một phần",
+   "Điểm kết thúc cố định là điểm xuất phát chiều đi",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-053",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận danh sách đơn hàng đang chờ phân công từ Hệ chức năng 1, bao gồm địa điểm lấy hàng, giao hàng, loại hàng, khối lượng, thể tích và thời gian yêu cầu; tiếp nhận các điều kiện tương thích vận chuyển, bao gồm loại hàng hóa được phép chở, yêu cầu bảo quản, phương tiện chuyên dụng và điều kiện xếp dỡ.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-054",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu bản đồ và mạng lưới đường bộ để xác định khoảng cách địa lý theo đường bộ, vị trí lấy hàng và hướng di chuyển của đơn hàng.",
+   "Một phần",
+   "Qua OSRM",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-055",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống xác định điểm giao hàng cuối cùng và thời gian dự kiến hoàn thành chiều đi làm điểm xuất phát và mốc thời gian tham chiếu cho hành trình chiều về. Hệ thống xác định chuyến chiều đi đủ điều kiện khai thác chiều về và ghi nhận khối lượng, thể tích còn lại của phương tiện sau chiều đi.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-056",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống xác định khu vực tìm kiếm quanh điểm giao cuối cùng hoặc dọc theo hành trình từ điểm giao cuối cùng đến điểm kết thúc chiều về.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-057",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống lọc các đơn hàng chưa bị hủy, đang chờ phân công và chưa được phân bổ cho phương tiện khác.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-058",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống lọc sơ bộ đơn hàng dựa trên khoảng cách đường bộ từ điểm giao cuối cùng đến điểm lấy hàng, hoặc mức độ gần với hành trình quay về đã xác định.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-059",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống kiểm tra khả năng tương thích giữa loại hàng hóa của đơn hàng và phương tiện, bao gồm yêu cầu bảo quản, hàng dễ vỡ, hàng cần thiết bị chuyên dụng hoặc điều kiện vận chuyển đặc biệt; kiểm tra khối lượng và thể tích của đơn hàng so với tải trọng và thể tích còn khả dụng của phương tiện; kiểm tra điều kiện xếp dỡ, khả năng tiếp nhận hàng và các giới hạn vận chuyển khác của phương tiện.",
+   "Một phần",
+   "Theo năng lực xe; chưa kiểm hàng dễ vỡ",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-060",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống kiểm tra mức độ phù hợp về hướng vận chuyển bằng cách so sánh vị trí giao hàng của đơn hàng với hành trình quay về và điểm kết thúc dự kiến.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-061",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống kiểm tra thời gian lấy hàng và giao hàng của đơn hàng so với thời gian phương tiện có thể bắt đầu hành trình chiều về và thời gian làm việc còn lại của tài xế.",
+   "Một phần",
+   "Có kiểm tra cơ bản",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-062",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tổng hợp các đơn hàng vượt qua điều kiện sàng lọc và tạo danh sách đơn hàng tiềm năng có thể xem xét ghép vào chuyến về.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-063",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tạo các tổ hợp đơn hàng ứng viên sơ bộ, bảo đảm tổng tải trọng và thể tích không vượt quá năng lực còn khả dụng của phương tiện.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-064",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Trung bình",
+   "Hệ thống ghi nhận lý do loại bỏ hoặc không đề xuất đối với đơn hàng không đáp ứng điều kiện về vị trí, hướng vận chuyển, tải trọng, loại hàng hoặc thời gian.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-065",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống chuyển dữ liệu các đơn hàng ứng viên, tổ hợp sơ bộ và thông tin chuyến xe chiều đi sang Hệ chức năng 5 để lựa chọn tổ hợp và tối ưu tuyến đường chiều về.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-066",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tính quãng đường đi vòng phát sinh và quãng đường chạy rỗng từ điểm giao cuối đến điểm lấy hàng chiều về cho từng đơn ứng viên, không chỉ khoảng cách giữa điểm giao và điểm lấy.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-067",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống hiển thị danh sách đơn hàng tiềm năng, bao gồm mã đơn, địa điểm lấy hàng, địa điểm giao hàng, loại hàng, khối lượng, thể tích và thời gian yêu cầu; hiển thị thông tin kiểm tra tương thích của từng đơn hàng, bao gồm tình trạng đáp ứng về tải trọng, thể tích, loại hàng và thời gian.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-068",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống hiển thị các tổ hợp đơn hàng ứng viên sơ bộ cùng tổng khối lượng, tổng thể tích và mức sử dụng năng lực phương tiện.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-069",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Trung bình",
+   "Hệ thống hiển thị danh sách đơn hàng bị loại khỏi kết quả đề xuất cùng nguyên nhân cụ thể.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-070",
+   "4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống cung cấp danh sách đơn hàng và tổ hợp ứng viên, thông tin phương tiện, tài xế, điểm xuất phát và điểm kết thúc dự kiến",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-071",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận danh sách đơn hàng ứng viên từ Hệ chức năng 4, bao gồm mã đơn, địa điểm lấy/giao hàng, loại hàng, khối lượng, thể tích và thời gian yêu cầu; tiếp nhận thông tin các tổ hợp đơn hàng ứng viên sơ bộ, bao gồm danh sách đơn trong từng tổ hợp và tổng tải trọng, thể tích tương ứng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-072",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin phương tiện và tài xế liên quan, bao gồm tải trọng, thể tích còn khả dụng, loại xe, mức tiêu hao nhiên liệu, tình trạng và lịch làm việc.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-073",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin chuyến chiều đi và hành trình chiều về dự kiến, bao gồm điểm xuất phát chiều về, điểm kết thúc, thời gian bắt đầu và các giới hạn lịch trình; tiếp nhận các điều kiện tối ưu do người điều phối thiết lập, bao gồm phương tiện tham gia, phạm vi thời gian, điểm kết thúc và các yêu cầu vận chuyển bắt buộc.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-074",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin doanh thu dự kiến của từng đơn hàng từ Hệ chức năng 1, bao gồm giá cước vận chuyển và các khoản thu liên quan nếu có.",
+   "Một phần",
+   "Dùng giá cước; chưa phụ thu",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-075",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận các tham số chi phí ước tính, bao gồm định mức nhiên liệu, giá nhiên liệu, phí cầu đường, chi phí nhân công và các khoản chi phí trực tiếp liên quan.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-076",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống kiểm tra tính hợp lệ và trạng thái hiện tại của các đơn hàng ứng viên, loại bỏ đơn hàng đã hủy, đã được nhận vận chuyển hoặc không còn khả dụng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-077",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống xác định các phương tiện và chuyến xe tham gia tối ưu, bao gồm điểm xuất phát, điểm kết thúc và khoảng thời gian có thể thực hiện hành trình chiều về.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-078",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống xây dựng ma trận khoảng cách và thời gian di chuyển giữa điểm xuất phát, điểm lấy hàng, điểm giao hàng và điểm kết thúc của từng phương tiện.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-079",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống ước tính chi phí trực tiếp tăng thêm của hành trình dựa trên khoảng cách, thời gian di chuyển, mức tiêu hao nhiên liệu, phí cầu đường và các khoản chi phí liên quan.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-080",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống xác định phương án lựa chọn hoặc không lựa chọn từng đơn hàng ứng viên cho từng phương tiện, bảo đảm mỗi đơn hàng chỉ được phân bổ cho tối đa một phương tiện trong cùng phương án. Đơn hàng không được thuộc đồng thời nhiều phương án vận chuyển đang có hiệu lực (trừ trường hợp nghiệp vụ cho phép chia tách đơn).",
+   "Một phần",
+   "Lập thủ công tối đa 8 đơn; cần kiểm chứng giới hạn của từng chế độ tối ưu",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-081",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống xác định thứ tự các điểm lấy hàng và giao hàng trên từng tuyến chiều về, bảo đảm điểm lấy hàng được thực hiện trước điểm giao hàng tương ứng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-082",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống kiểm tra ràng buộc tải trọng, thể tích và tính tương thích hàng hóa trên từng phương tiện theo trình tự thực hiện các điểm lấy và giao hàng; kiểm tra tính liên tục của lịch trình nhiều chuyến, bảo đảm một phương tiện không được phân bổ vào các hành trình có thời gian chồng lấn và phải có đủ thời gian di chuyển giữa các chuyến.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-083",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống kiểm tra ràng buộc thời gian lấy hàng, giao hàng, thời gian phục vụ tại điểm dừng và giới hạn làm việc của tài xế.",
+   "Một phần",
+   "Ràng buộc giờ làm/nghỉ của tài xế trong chiều về; thuật toán còn giới hạn tổ hợp nhỏ (G3) [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "chèn nghỉ 15 phút mỗi 4 giờ lái liên tục; làm tiếp 11 giờ ngay sau chuyến dài: bị coi vi phạm giờ làm/ngày"
+  ],
+  [
+   "FR-084",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống giải bài toán tối ưu đồng thời việc lựa chọn đơn hàng, phân bổ phương tiện và sắp xếp thứ tự tuyến đường chiều về trong phạm vi nhiều phương tiện, nhiều chuyến. Phạm vi MVP: một phương tiện, một đến hai đơn hàng chiều về; nhiều phương tiện, nhiều chuyến là phạm vi mở rộng.",
+   "Một phần",
+   "Chiều đi: tối ưu nhiều xe, nhiều đơn đã làm; chiều về mới ghép cho 1 xe/lần chạy (bằng ALNS, tới 6 đơn), chưa đa xe [đã kiểm thử tự động]",
+   "G3 Tối ưu thuật toán",
+   "đội xe lớn: phương án dùng nhiều xe; xác nhận phương án nhiều xe: tạo nhiều chuyến một lần; chạy tối ưu chiều về"
+  ],
+  [
+   "FR-085",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tính doanh thu dự kiến từ các đơn hàng được lựa chọn trong từng phương án vận chuyển.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-086",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tính lợi nhuận đóng góp ước tính của từng phương án bằng doanh thu dự kiến trừ chi phí trực tiếp tăng thêm ước tính.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-087",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống loại các phương án vi phạm ràng buộc vận chuyển, sau đó so sánh và xếp hạng các phương án còn lại theo thứ tự: tính khả thi, lợi nhuận đóng góp ước tính, quãng đường phát sinh, thời gian hoàn thành và mức độ phù hợp với hành trình quay về.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-088",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống tiếp nhận sự kiện thay đổi (đơn mới, đơn bị hủy, đơn được phương tiện khác nhận, xe trễ, đổi vị trí, sự cố phương tiện), kiểm tra lại tính hợp lệ của phương án đang đề xuất, loại phương án không còn khả thi, tính lại danh sách phương án và thông báo cho điều phối viên; phương án mới chỉ có hiệu lực sau khi người có thẩm quyền xác nhận.",
+   "Một phần",
+   "Lập lại kế hoạch từ sự kiện chậm/sự cố; chưa đủ mọi loại sự kiện (đơn mới, đơn bị hủy...) [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "lập lại kế hoạch: đề xuất hoặc giữ nguyên (dự phòng); mất tín hiệu GPS sinh cảnh báo"
+  ],
+  [
+   "FR-089",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Khi đơn hàng chiều về đã ghép bị hủy, hệ thống đề xuất phương án dự phòng (đơn thay thế khả thi hoặc quay về không tải) và so sánh với phương án đang thực hiện.",
+   "Một phần",
+   "Có đề xuất dự phòng/giữ nguyên; so sánh đầy đủ với phương án đang chạy thuộc G3 [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "lập lại kế hoạch: đề xuất hoặc giữ nguyên (dự phòng)"
+  ],
+  [
+   "FR-090",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống cho phép người có thẩm quyền xác nhận hoặc từ chối phương án chiều về; khi từ chối phải ghi lý do, và phương án bị từ chối không được dùng cho chuyến xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-091",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Khi xác nhận ghép đơn chiều về, hệ thống kiểm tra lại trạng thái đơn và khóa đơn bằng một thao tác có kiểm soát để hai phương tiện không thể cùng nhận một đơn.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-092",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống hiển thị danh sách đơn hàng được lựa chọn và đơn hàng không được lựa chọn trong phương án tối ưu, kèm thông tin phân bổ theo phương tiện; hiển thị phương tiện và tài xế được đề xuất cho từng hành trình chiều về; hiển thị thứ tự các điểm lấy hàng, giao hàng và tuyến đường tương ứng trên bản đồ cho từng phương tiện; hiển thị tổng quãng đường, thời gian dự kiến, thời gian đến từng điểm dừng và mức sử dụng tải trọng, thể tích của mỗi phương tiện.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-093",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống hiển thị doanh thu dự kiến, chi phí trực tiếp tăng thêm ước tính và lợi nhuận đóng góp ước tính của từng phương án.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-094",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Trung bình",
+   "Hệ thống hiển thị các đơn hàng không được lựa chọn và nguyên nhân, bao gồm không phù hợp về thời gian, sức chứa, hướng vận chuyển hoặc không làm tăng hiệu quả kinh tế của phương án.",
+   "Một phần",
+   "Lưu lý do sàng lọc, giới hạn 100, thứ hạng và lợi nhuận. Cần kiểm chứng thêm từng nhánh loại trên dữ liệu thực tế [đã kiểm thử tự động]",
+   "G3 Tối ưu thuật toán",
+   "chiều về: từng ứng viên có lý do loại hoặc kết quả xếp hạng"
+  ],
+  [
+   "FR-095",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống lưu và cung cấp phương án chiều về đã được xác nhận, bao gồm đơn hàng, phương tiện, tài xế, tuyến đường, doanh thu và chi phí ước tính ",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-096",
+   "5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "Cao",
+   "Hệ thống giải thích lý do chọn hoặc loại từng phương án (ràng buộc bị vi phạm, lợi ích tăng thêm, quãng đường phát sinh, mức đáp ứng thời gian).",
+   "Một phần",
+   "Đã giải thích sàng lọc, xếp hạng và lợi nhuận; cần đối chiếu các trường hợp đồng hạng",
+   "G3 Tối ưu thuật toán",
+   ""
+  ],
+  [
+   "FR-097",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin chuyến xe đã được xác nhận, bao gồm mã chuyến, phương tiện, tài xế, thời gian và lộ trình; tiếp nhận danh sách đơn hàng chiều về được phân công cho từng chuyến xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-098",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tiếp nhận giá cước vận chuyển đã thỏa thuận của từng đơn hàng để xác định doanh thu dự kiến.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-099",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tiếp nhận định mức tiêu hao nhiên liệu và chi phí vận hành trên mỗi kilômét của từng phương tiện.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-100",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống cho phép nhập hoặc cập nhật giá nhiên liệu, phí cầu đường và các đơn giá chi phí vận tải áp dụng trong kỳ. Mỗi đơn giá có thời gian hiệu lực (từ ngày – đến ngày) và có thể áp dụng cho một loại xe hoặc cho tất cả loại xe.",
+   "Đã có",
+   "Đơn giá có thời gian hiệu lực, theo loại xe (ghi đè đơn giá chung); phương án/chuyến dùng đơn giá có hiệu lực tại ngày chạy [đã kiểm thử tự động]",
+   "Đã xong",
+   "kế toán nhập đơn giá nhiên liệu mới có hiệu lực từ ngày sau; đơn giá cũ tự kết thúc vào ngày liền trước; không cho nhập đơn giá hiệu lực lùi trước đơn giá đã có; điều phối không có quyền nhập đơn giá"
+  ],
+  [
+   "FR-101",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống cho phép ghi nhận chi phí phát sinh của chuyến xe, bao gồm nhiên liệu thực tế, phí cầu đường, bốc dỡ, phí chờ, nhân công và các khoản khác. Mỗi khoản chi phí được ghi kèm số chứng từ, người ghi nhận và được đánh dấu nếu là chi phí phát sinh thêm do nhận đơn chiều về.",
+   "Đã có",
+   "Ghi chi phí thực tế theo khoản mục, bắt buộc số chứng từ, ghi người nhập/thời điểm; tính lại kết quả kinh tế thực tế [đã kiểm thử tự động]",
+   "Đã xong",
+   "kế toán ghi chi phí phí cầu đường thực tế kèm chứng từ; số tiền không khớp đơn giá × số lượng bị từ chối; điều phối không có quyền ghi chi phí; kết quả kinh tế thực tế được tính lại sau khi ghi chi phí; xóa khoản chi phí nhập tay, kết quả kinh tế được tính lại"
+  ],
+  [
+   "FR-102",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu thực tế sau khi chuyến xe hoàn thành, bao gồm quãng đường thực tế, thời gian thực hiện, doanh thu thực nhận và chứng từ chi phí.",
+   "Một phần",
+   "Đã nhận chi phí và doanh thu thực tế kèm chứng từ; quãng đường/thời gian thực tế lấy từ GPS, chưa có màn hình nhập tay các số này [đã kiểm thử tự động]",
+   "G4 Kinh tế, dashboard, báo cáo",
+   "kế toán ghi chi phí phí cầu đường thực tế kèm chứng từ; kết quả kinh tế thực tế được tính lại sau khi ghi chi phí"
+  ],
+  [
+   "FR-103",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống xác định doanh thu dự kiến của phương án bằng cách tổng hợp giá cước của các đơn hàng được phân công.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-104",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống phân loại chi phí thành chi phí nhiên liệu, phí cầu đường, nhân công, bốc dỡ, phí chờ và các khoản chi phí trực tiếp khác.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-105",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tính chi phí nhiên liệu dự kiến dựa trên quãng đường, định mức tiêu hao nhiên liệu của phương tiện và giá nhiên liệu; tính tổng chi phí trực tiếp dự kiến của phương án vận chuyển từ các khoản chi phí thành phần.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-106",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tính lợi nhuận đóng góp dự kiến bằng doanh thu dự kiến trừ chi phí trực tiếp dự kiến; tính các chỉ tiêu kinh tế bổ sung gồm chi phí trên mỗi kilômét, doanh thu trên mỗi kilômét và tỷ lệ lợi nhuận đóng góp trên doanh thu.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-107",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống xây dựng phương án cơ sở quay về rỗng để làm căn cứ so sánh với phương án có ghép đơn chiều về; xác định chi phí của phương án quay về rỗng dựa trên lộ trình quay về và các khoản chi phí trực tiếp tương ứng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-108",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tính doanh thu tăng thêm, chi phí tăng thêm và lợi nhuận đóng góp tăng thêm khi phương tiện nhận đơn hàng chiều về.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-109",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tính số kilômét chạy rỗng được giảm thiểu và mức độ cải thiện hiệu quả khai thác phương tiện so với phương án cơ sở.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-110",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống tính toán lại doanh thu, chi phí và lợi nhuận đóng góp dựa trên dữ liệu thực tế sau khi chuyến xe hoàn thành.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-111",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống so sánh chi phí thực tế với chi phí dự kiến theo từng khoản mục và xác định mức chênh lệch.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-112",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống cho phép ghi nhận nguyên nhân chênh lệch chi phí, chẳng hạn phát sinh quãng đường, giá nhiên liệu thay đổi, thời gian chờ hoặc chi phí bốc dỡ tăng.",
+   "Đã có",
+   "Ghi nguyên nhân chênh lệch theo khoản mục; bắt buộc giải trình khi vượt ngưỡng cấu hình (variance_note_pct) [đã kiểm thử tự động]",
+   "Đã xong",
+   "đối chiếu dự kiến – thực tế theo khoản mục, phát hiện chênh lệch phải giải trình"
+  ],
+  [
+   "FR-113",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống phân biệt chi phí phát sinh thêm do nhận đơn chiều về với các chi phí đã phát sinh hoặc phải chịu dù phương tiện quay về rỗng.",
+   "Một phần",
+   "Tách phần tăng thêm do ghép đơn khỏi phần phải chịu khi về rỗng trong so sánh A/B; chưa phân bổ chi phí cố định chi tiết [đã kiểm thử tự động]",
+   "G4 Kinh tế, dashboard, báo cáo",
+   "so sánh phương án A (về rỗng) và B (ghép đơn chiều về); báo cáo hiệu quả chiều về (A rỗng so với B ghép đơn)"
+  ],
+  [
+   "FR-114",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống hiển thị bảng tổng hợp doanh thu, chi phí trực tiếp và lợi nhuận đóng góp dự kiến của từng chuyến xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-115",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống hiển thị bảng so sánh phương án quay về rỗng và phương án có ghép đơn chiều về, bao gồm doanh thu, chi phí và lợi nhuận đóng góp; hiển thị mức lợi nhuận đóng góp tăng thêm và số kilômét chạy rỗng được giảm thiểu khi khai thác đơn hàng chiều về.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-116",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống hiển thị báo cáo đối chiếu giữa chi phí dự kiến và chi phí thực tế theo từng khoản mục.",
+   "Đã có",
+   "Đối chiếu dự kiến/thực tế/chênh lệch theo từng khoản mục của chuyến [đã kiểm thử tự động]",
+   "Đã xong",
+   "đối chiếu dự kiến – thực tế theo khoản mục, phát hiện chênh lệch phải giải trình"
+  ],
+  [
+   "FR-117",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống hiển thị kết quả kinh tế thực tế của chuyến xe sau khi hoàn thành, bao gồm doanh thu, chi phí trực tiếp và lợi nhuận đóng góp.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-118",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống lưu trữ và cung cấp dữ liệu kinh tế đã tổng hợp cho chức năng 8 để xây dựng dashboard và báo cáo quản trị.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-119",
+   "6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "Cao",
+   "Hệ thống so sánh Phương án A (điều phối thông thường, không khai thác chiều về) và Phương án B (có tối ưu chiều đi/về) trên cùng tập đơn, phương tiện, tải trọng, chi phí đơn vị, điều kiện thời gian và phạm vi tính toán; hỗ trợ chạy theo kịch bản.",
+   "Đã có",
+   "So sánh A (về rỗng) và B (ghép đơn) trên cùng chuyến: doanh thu, chi phí, lợi nhuận, quãng đường rỗng [đã kiểm thử tự động]",
+   "Đã xong",
+   "so sánh phương án A (về rỗng) và B (ghép đơn chiều về)"
+  ],
+  [
+   "FR-120",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin chuyến xe đã được xác nhận, bao gồm mã chuyến, phương tiện, tài xế, lộ trình và thời gian dự kiến;  tiếp nhận danh sách đơn hàng được phân công cho chuyến xe, bao gồm thứ tự lấy hàng và giao hàng; tiếp nhận các mốc thời gian dự kiến tại điểm lấy hàng, điểm giao hàng và thời gian hoàn thành chuyến xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-121",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin cập nhật trạng thái chuyến xe từ nhân viên điều phối hoặc tài xế; tiếp nhận thời gian thực tế đến và rời từng điểm lấy hàng, giao hàng.",
+   "Một phần",
+   "Tài xế cập nhật điểm dừng, hỗ trợ tách đơn. Chưa nghiệm thu riêng thời gian đến/rời và quyền điều phối [đã kiểm thử tự động]",
+   "Cần nghiệm thu bổ sung",
+   "lấy một phần tạo đơn còn lại; đơn tách liên kết hai chiều; tách đơn bảo toàn hàng và cước; gửi lại không tách trùng đơn"
+  ],
+  [
+   "FR-122",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống tiếp nhận kết quả giao hàng, bao gồm giao thành công, giao không thành công, giao một phần hoặc bị từ chối nhận hàng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-123",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin sự cố trong quá trình vận chuyển, bao gồm loại sự cố, thời điểm, địa điểm và nội dung mô tả.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-124",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống tiếp nhận hình ảnh, biên bản hoặc thông tin xác nhận giao nhận hàng hóa nếu có Hệ thống ghi nhận tên người xác nhận nhận hàng, thời điểm xác nhận và người tải chứng từ lên.",
+   "Đã có",
+   "Ảnh/PDF kiểm tra định dạng thực, ≤5MB, tên người nhận, thời điểm [đã kiểm thử tự động]",
+   "Đã xong",
+   "tài xế tải ảnh xác nhận giao/nhận; tệp không phải ảnh/PDF bị từ chối; tải tệp chứng từ về; điều phối xem được chứng từ đơn hàng"
+  ],
+  [
+   "FR-125",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống tiếp nhận thông tin điều chỉnh kế hoạch vận chuyển đã được người có thẩm quyền xác nhận, chẳng hạn thay đổi thời gian giao hàng hoặc thứ tự điểm dừng. Hệ thống phải bắt buộc ghi nhận lý do điều chỉnh.",
+   "Đã có",
+   "Điều chỉnh giờ giao/thứ tự do người có thẩm quyền duyệt, có step-up [đã kiểm thử tự động]",
+   "Đã xong",
+   "điều phối đề xuất đổi giờ giao; quản lý duyệt điều chỉnh; điều phối không có quyền duyệt điều chỉnh; đổi thứ tự với danh sách sai bị chặn"
+  ],
+  [
+   "FR-126",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống tiếp nhận bản ghi vị trí phương tiện từ nguồn bên ngoài (mã xe, vĩ độ, kinh độ, tốc độ nếu có, thời điểm ghi nhận). Thiết bị phần cứng và nhà cung cấp GPS nằm ngoài phạm vi hệ thống.",
+   "Một phần",
+   "API JSON + OsmAnd/Traccar + ứng dụng tài xế; chưa thử với thiết bị phần cứng thật [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "tiếp nhận GPS JSON: nhận điểm hợp lệ, từ chối điểm sai; tiếp nhận GPS theo giao thức OsmAnd/Traccar; khóa API sai bị từ chối"
+  ],
+  [
+   "FR-127",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống khởi tạo hồ sơ theo dõi cho từng chuyến xe và liên kết các đơn hàng thuộc chuyến xe đó; thiết lập trạng thái ban đầu của chuyến xe và đơn hàng dựa trên trạng thái kế hoạch đã xác nhận.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-128",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống quản lý trạng thái chuyến xe theo các giai đoạn: Chờ khởi hành, Đang vận chuyển, Tạm dừng, Hoàn thành, Có sự cố và Đã hủy. Chuyến xe không có trạng thái \"Nháp\". Chuyến chỉ được hủy khi chưa khởi hành; khi hủy chuyến, các đơn hàng thuộc chuyến được giải phóng về trạng thái phù hợp theo Phụ lục A.",
+   "Đã có",
+   "Có",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-129",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống quản lý trạng thái đơn hàng theo vòng đời tại Phụ lục A, gồm: Chờ phân công, Đã phân công, Đã ghép chiều về, Chờ lấy hàng, Đang lấy hàng, Đã lấy hàng, Đang giao hàng, Giao thành công, Giao một phần, Giao không thành công và Đã hủy.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-130",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống ghi nhận thời điểm và người thực hiện mỗi lần cập nhật trạng thái của chuyến xe hoặc đơn hàng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-131",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống kiểm tra tính hợp lệ của chuyển đổi trạng thái, không cho phép chuyển sang trạng thái không phù hợp với trình tự nghiệp vụ.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-132",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống xác định tiến độ thực hiện tại từng điểm lấy hàng và giao hàng dựa trên trạng thái và thời gian thực tế được cập nhật.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-133",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống ghi nhận kết quả giao hàng và yêu cầu bổ sung lý do khi giao hàng không thành công hoặc chỉ giao được một phần. Đối với giao một phần, hệ thống ghi nhận khối lượng và số lượng thực giao.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-134",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống ghi nhận sự cố vận chuyển, liên kết sự cố với chuyến xe hoặc đơn hàng liên quan và lưu lịch sử xử lý.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-135",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống so sánh thời gian thực tế với thời gian dự kiến tại từng điểm dừng để xác định tình trạng đúng giờ hoặc chậm trễ.",
+   "Một phần",
+   "So sánh dự kiến/thực tế dựa trên vị trí GPS; chưa so từng điểm dừng bằng giờ thực tế cho mọi trường hợp [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "giám sát chạy và phát hiện chậm; cảnh báo chậm xuất hiện cho điều phối"
+  ],
+  [
+   "FR-136",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống xác định các đơn hàng có nguy cơ giao trễ dựa trên thời gian dự kiến, trạng thái hiện tại và tiến độ cập nhật.",
+   "Đã có",
+   "Phát hiện nguy cơ chậm và đã chậm [đã kiểm thử tự động]",
+   "Đã xong",
+   "giám sát chạy và phát hiện chậm; cảnh báo chậm xuất hiện cho điều phối"
+  ],
+  [
+   "FR-137",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống cập nhật lại các mốc thời gian dự kiến còn lại khi kế hoạch vận chuyển được điều chỉnh và xác nhận.",
+   "Đã có",
+   "Cập nhật mốc dự kiến sau khi điều chỉnh được duyệt [đã kiểm thử tự động]",
+   "Đã xong",
+   "điều phối đề xuất đổi giờ giao; quản lý duyệt điều chỉnh; giờ giao dự kiến đã được cập nhật"
+  ],
+  [
+   "FR-138",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống xác định trạng thái hoàn thành của chuyến xe dựa trên kết quả thực hiện các điểm dừng và đơn hàng thuộc chuyến xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-139",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống lưu trữ lịch sử trạng thái, thời gian thực hiện, kết quả giao nhận và sự cố để phục vụ tra cứu, kiểm tra.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-140",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống cho phép tạm dừng và tiếp tục chuyến xe (ghi lý do, người thực hiện, thời điểm); chuyến Tạm dừng chuyển lại Đang vận chuyển khi tiếp tục.",
+   "Một phần",
+   "Có tạm dừng và tiếp tục",
+   "G2 Vận hành, GPS, giờ lái xe",
+   ""
+  ],
+  [
+   "FR-141",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống cho phép hủy chuyến xe khi chuyến đang ở trạng thái Chờ khởi hành, Tạm dừng hoặc Có sự cố (bắt buộc lý do và xác thực lại thao tác), ghi lịch sử trạng thái và giải phóng các đơn chưa lấy hàng (Chờ lấy hàng, Đang lấy hàng) về trạng thái Chờ phân công.",
+   "Một phần",
+   "Có xác thực lại và trả đơn chưa lấy; chưa cho hủy sau xuất phát, kể cả khi chưa lấy hàng [đã kiểm thử tự động]",
+   "G2 Vận hành, GPS, giờ lái xe",
+   "hủy chuyến yêu cầu xác thực lại; hủy chuyến, giải phóng đơn; BE-04 chặn hủy chuyến"
+  ],
+  [
+   "FR-142",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống kiểm tra bản ghi vị trí (tọa độ trong phạm vi hợp lệ, không trùng xe và thời điểm), gắn với chuyến đang thực hiện và lưu lịch sử vị trí.",
+   "Đã có",
+   "Kiểm tra phạm vi tọa độ, chống trùng, gắn chuyến đang chạy, lưu lịch sử [đã kiểm thử tự động]",
+   "Đã xong",
+   "tiếp nhận GPS JSON: nhận điểm hợp lệ, từ chối điểm sai; lịch sử hành trình của chuyến; GPS: báo trùng, tốc độ âm và thời điểm quá lớn; GPS trước khi khởi hành không thuộc chuyến mới"
+  ],
+  [
+   "FR-143",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống hiển thị danh sách chuyến xe đang thực hiện cùng trạng thái, tài xế, phương tiện và tiến độ hiện tại; hiển thị tiến độ thực hiện từng đơn hàng và các điểm lấy hàng, giao hàng thuộc chuyến xe.",
+   "Một phần",
+   "Có theo dõi vị trí theo chuyến; cần nghiệm thu bản đồ và tiến độ thực địa",
+   "G2 Vận hành, GPS, giờ lái xe",
+   ""
+  ],
+  [
+   "FR-144",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống hiển thị danh sách sự cố, đơn hàng giao không thành công và lý do tương ứng.",
+   "Đã có",
+   "Danh sách sự cố, lọc theo trạng thái, hành động xử lý [đã kiểm thử tự động]",
+   "Đã xong",
+   "tài xế báo sự cố; danh sách sự cố lọc theo trạng thái; ghi hành động xử lý sự cố; sự cố chuyển sang Đang xử lý"
+  ],
+  [
+   "FR-145",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống hiển thị cảnh báo các chuyến xe hoặc đơn hàng có nguy cơ chậm trễ hoặc đã chậm trễ so với kế hoạch. Cảnh báo có vòng đời trạng thái (mới, đã xem, đã xử lý) và ghi nhận người xử lý.",
+   "Đã có",
+   "Vòng đời cảnh báo; chống trùng; cảnh báo mất GPS [đã kiểm thử tự động]",
+   "Đã xong",
+   "cảnh báo chậm xuất hiện cho điều phối; điều phối xác nhận đã xem cảnh báo; không sinh cảnh báo trùng; mất tín hiệu GPS sinh cảnh báo"
+  ],
+  [
+   "FR-146",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống hiển thị lịch sử cập nhật trạng thái của từng chuyến xe và đơn hàng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-147",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Cao",
+   "Hệ thống cung cấp trạng thái hoàn thành, thời gian thực tế và kết quả giao nhận cho chức năng 1, chức năng 6 và chức năng 8.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-148",
+   "7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "Trung bình",
+   "Hệ thống hiển thị vị trí gần nhất của phương tiện đang thực hiện chuyến và lịch sử vị trí theo chuyến; ghi rõ kế hoạch là kết quả lập kế hoạch, không phải điều phối GPS thời gian thực.",
+   "Đã có",
+   "Bản đồ trực tiếp và lịch sử hành trình; nguồn vị trí được gắn nhãn (kể cả Giả lập) [đã kiểm thử tự động]",
+   "Đã xong",
+   "bản đồ trực tiếp có xe với vị trí mới nhất; lịch sử hành trình của chuyến"
+  ],
+  [
+   "FR-149",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu đơn hàng, bao gồm mã đơn, khách hàng, địa điểm lấy/giao hàng, giá cước và trạng thái đơn hàng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-150",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu phương tiện và tài xế, bao gồm loại xe, tải trọng, dung tích, định mức nhiên liệu và tình trạng hoạt động.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-151",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu kế hoạch vận chuyển chiều đi, bao gồm số chuyến, phương tiện, tài xế, lộ trình và quãng đường dự kiến.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-152",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu tìm kiếm và ghép đơn chiều về, bao gồm số lượng đơn được đề xuất, số lượng đơn được lựa chọn và các trường hợp bị loại.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-153",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu tối ưu tuyến đường chiều về, bao gồm phương án được xác nhận, đơn hàng được ghép, phương tiện, lộ trình và kết quả ước tính.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-154",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu doanh thu, chi phí trực tiếp và lợi nhuận đóng góp dự kiến, thực tế của các chuyến xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-155",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận dữ liệu trạng thái vận tải, thời gian thực tế, kết quả giao nhận, sự cố và tình trạng hoàn thành chuyến xe.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-156",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tiếp nhận tiêu chí lọc và tham số báo cáo do người dùng lựa chọn, bao gồm khoảng thời gian, phương tiện, tài xế, trạng thái và loại chuyến.",
+   "Một phần",
+   "Chưa có bộ lọc đầy đủ",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "FR-157",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Trung bình",
+   "Hệ thống cho phép Quản trị hệ thống quản lý mẫu báo cáo (tên, danh sách chỉ tiêu, phạm vi thời gian) để FR-167 sử dụng.",
+   "Đã có",
+   "Quản trị tạo/sửa mẫu: tên, danh sách chỉ tiêu, phạm vi thời gian, nhóm theo [đã kiểm thử tự động]",
+   "Đã xong",
+   "có mẫu báo cáo mặc định; quản trị tạo mẫu báo cáo; quản trị sửa mẫu; điều phối không quản lý được mẫu báo cáo; mẫu báo cáo với chỉ tiêu không tồn tại bị từ chối; mẫu báo cáo trùng mã bị từ chối"
+  ],
+  [
+   "FR-158",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống kiểm tra tính đầy đủ và hợp lệ của dữ liệu trước khi đưa vào tổng hợp và báo cáo. Phạm vi: kiểm tra trước khi tổng hợp báo cáo (khác FR-007: kiểm tra khi nhập đơn).",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-159",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống chuẩn hóa dữ liệu theo mã đơn hàng, mã chuyến xe, phương tiện và thời gian để tránh tổng hợp trùng lặp.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-160",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tổng hợp số lượng đơn hàng theo trạng thái, khoảng thời gian và khách hàng; tổng hợp số lượng chuyến xe theo trạng thái, phương tiện, tài xế và khoảng thời gian.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-161",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tính tỷ lệ đơn hàng giao thành công và tỷ lệ đơn hàng giao đúng hạn trong kỳ báo cáo.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-162",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tính tỷ lệ chuyến xe có khai thác đơn hàng chiều về trên tổng số chuyến xe đủ điều kiện khai thác chiều về; tính tỷ lệ chuyến xe quay về rỗng trong nhóm chuyến xe đủ điều kiện so sánh; tổng hợp quãng đường chạy rỗng và quãng đường được giảm thiểu nhờ ghép đơn chiều về. Công thức chuẩn (tài liệu mô tả mục VIII.3): Tỷ lệ chạy rỗng = tổng km chạy rỗng / tổng km vận hành × 100%; Mức giảm = km rỗng trước giải pháp − km rỗng sau giải pháp; Tỷ lệ ghép đơn = số đơn được xác nhận ghép / số đơn được đề xuất × 100%. Quãng đường từ điểm giao cuối đến điểm lấy hàng chiều về vẫn là km chạy rỗng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-163",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tổng hợp doanh thu, chi phí trực tiếp và lợi nhuận đóng góp theo chuyến xe, phương tiện và khoảng thời gian; tính tỷ lệ lợi nhuận đóng góp trên doanh thu và các chỉ tiêu chi phí/km, doanh thu/km.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-164",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống so sánh kết quả vận tải và hiệu quả khai thác chiều về giữa các khoảng thời gian được lựa chọn.",
+   "Đã có",
+   "So sánh hai kỳ bất kỳ theo mọi chỉ tiêu, có chênh lệch và % [đã kiểm thử tự động]",
+   "Đã xong",
+   "so sánh hai kỳ"
+  ],
+  [
+   "FR-165",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tổng hợp các chỉ tiêu thành dữ liệu hiển thị trên dashboard quản trị.",
+   "Đã có",
+   "17 chỉ tiêu định nghĩa một nơi; dashboard hiển thị 30 ngày so kỳ trước [đã kiểm thử tự động]",
+   "Đã xong",
+   "danh mục chỉ tiêu báo cáo; dashboard chỉ tiêu 30 ngày có xu hướng"
+  ],
+  [
+   "FR-166",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống lọc dữ liệu báo cáo theo các tiêu chí do người dùng lựa chọn.",
+   "Đã có",
+   "Lọc theo kỳ, chiều và khách hàng; nhóm theo ngày/tuần/tháng/xe/tài xế/hướng/loại xe. Truy xuất giữ bộ lọc khách hàng. [đã kiểm thử tự động]",
+   "Đã xong",
+   "báo cáo theo ngày có dữ liệu, tổng khớp từng dòng; so sánh hai kỳ; lọc theo chiều về; truy xuất đúng đơn theo khách DH-0001; truy xuất đúng đơn theo khách DH-0002"
+  ],
+  [
+   "FR-167",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tổng hợp dữ liệu theo mẫu báo cáo được lựa chọn, bảo đảm các chỉ tiêu và phạm vi thời gian thống nhất.",
+   "Đã có",
+   "Báo cáo chạy theo mẫu, chỉ tiêu và kỳ do mẫu quy định [đã kiểm thử tự động]",
+   "Đã xong",
+   "chạy báo cáo theo mẫu: chỉ tiêu và kỳ do mẫu quyết định; mẫu sau khi sửa dùng đủ chỉ tiêu mới"
+  ],
+  [
+   "FR-168",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống hiển thị dashboard tổng quan về đơn hàng, chuyến xe, phương tiện, tài xế và tình hình vận hành; hiển thị dashboard chuyên sâu về khai thác chiều về, bao gồm tỷ lệ ghép đơn, tỷ lệ quay về rỗng và quãng đường chạy rỗng giảm được; hiển thị các chỉ tiêu kinh tế gồm doanh thu, chi phí trực tiếp, lợi nhuận đóng góp và lợi nhuận đóng góp tăng thêm.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-169",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống hiển thị bảng dữ liệu chi tiết theo các điều kiện lọc và cho phép truy cập đến đơn hàng hoặc chuyến xe liên quan.",
+   "Đã có",
+   "Từ chỉ tiêu đến tối đa 500 chuyến gần nhất và liên kết đơn còn hiệu lực theo khách hàng, có kiểm tra quyền xem đơn. [đã kiểm thử tự động]",
+   "Đã xong",
+   "xem chuyến cấu thành chỉ tiêu (drill-down); truy xuất đúng đơn theo khách DH-0001; truy xuất đúng đơn theo khách DH-0002; từ chối truy xuất báo cáo ngược ngày"
+  ],
+  [
+   "FR-170",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống cho phép xem chi tiết dữ liệu nguồn của chỉ tiêu tổng hợp, bao gồm các chuyến xe hoặc đơn hàng cấu thành chỉ tiêu đó.",
+   "Đã có",
+   "Xem các chuyến cấu thành một chỉ tiêu của một dòng báo cáo [đã kiểm thử tự động]",
+   "Đã xong",
+   "xem chuyến cấu thành chỉ tiêu (drill-down)"
+  ],
+  [
+   "FR-171",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tạo báo cáo hoạt động vận tải theo ngày, tuần, tháng hoặc khoảng thời gian do người dùng lựa chọn.",
+   "Đã có",
+   "Báo cáo theo ngày/tuần/tháng/khoảng tùy chọn; kiểm tổng khớp và lợi nhuận = doanh thu − chi phí [đã kiểm thử tự động]",
+   "Đã xong",
+   "báo cáo theo ngày có dữ liệu, tổng khớp từng dòng; lợi nhuận = doanh thu − chi phí trong báo cáo"
+  ],
+  [
+   "FR-172",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống tạo báo cáo đánh giá hiệu quả ghép đơn chiều về, bao gồm so sánh phương án quay về rỗng và phương án có ghép đơn.",
+   "Đã có",
+   "Báo cáo hiệu quả chiều về: A rỗng so B ghép đơn, quãng đường rỗng tiết kiệm [đã kiểm thử tự động]",
+   "Đã xong",
+   "báo cáo hiệu quả chiều về (A rỗng so với B ghép đơn)"
+  ],
+  [
+   "FR-173",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống cho phép xuất báo cáo theo định dạng tệp được hỗ trợ, chẳng hạn Excel hoặc PDF.",
+   "Đã có",
+   "Xuất XLSX và PDF (font DejaVu kèm theo, tiếng Việt); mới kiểm thử trên Linux [đã kiểm thử tự động]",
+   "Đã xong",
+   "xuất báo cáo Excel; xuất báo cáo PDF (có tiếng Việt)"
+  ],
+  [
+   "FR-174",
+   "8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "Cao",
+   "Hệ thống cung cấp các chỉ tiêu và báo cáo theo quyền truy cập của từng nhóm người dùng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-175",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống cho phép tạo, khóa, mở khóa tài khoản, đặt lại và đổi mật khẩu, gán vai trò và phạm vi dữ liệu cho người dùng; cấu hình quyền xem, thêm, sửa, xóa của từng vai trò theo từng chức năng; chỉ người có thẩm quyền được thực hiện.",
+   "Một phần",
+   "Có phân quyền theo vai trò và cô lập theo khách hàng; chưa gán phạm vi dữ liệu theo đơn vị [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "tenant 2 không thấy xe tenant 1; điều phối KHÔNG vào được quản trị"
+  ],
+  [
+   "FR-176",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống cho phép quản lý danh mục dùng chung: loại hàng, loại phương tiện, quy tắc tương thích hàng–xe, năng lực phương tiện, hạng giấy phép, khoản mục chi phí, địa điểm (loại điểm: kho, khách hàng, bãi nghỉ, khác; người liên hệ tại điểm; tọa độ), cho phép ngừng sử dụng mà vẫn giữ dữ liệu lịch sử.",
+   "Một phần",
+   "Có xe, tài xế, khách hàng, địa điểm; chưa loại hàng, tương thích, năng lực",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "FR-177",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống cho phép gắn nhãn nguồn dữ liệu (thực tế, tham khảo, giả lập) cho đơn hàng, chi phí và kết quả đánh giá, đồng thời quản lý các bộ dữ liệu kịch bản mô phỏng; kết quả từ dữ liệu giả lập phải được ghi rõ.",
+   "Một phần",
+   "Kịch bản cục bộ độc lập, nhãn giả lập trên giao diện, API và báo cáo (tests/test_scenario.py). Thiếu nhãn thực tế/tham khảo từng dòng.",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "FR-178",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Trung bình",
+   "Hệ thống cho phép cấu hình các tham số hệ thống (thời gian hết phiên, ngưỡng khóa đăng nhập, thời hạn lưu nhật ký, giới hạn thời gian của bộ giải).",
+   "Đã có",
+   "Màn hình Quản trị > Cấu hình; kiểm tra khoảng giá trị, ghi nhật ký [đã kiểm thử tự động]",
+   "Đã xong",
+   "admin đổi thời gian hết phiên; tham số vượt giới hạn bị chặn; tham số được lưu"
+  ],
+  [
+   "FR-179",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống yêu cầu xác thực đa yếu tố (MFA) khi đăng nhập đối với vai trò đặc quyền (quản trị hệ thống, quản lý vận tải, người có quyền phê duyệt), cho phép đăng ký, thay thế và thu hồi yếu tố thứ hai.",
+   "Đã có",
+   "TOTP RFC 6238; đăng ký, thu hồi (người dùng/quản trị); bắt buộc theo vai trò khi bật mfa_enforce [đã kiểm thử tự động]",
+   "Đã xong",
+   "MFA: xác nhận OTP đúng, bật MFA; đăng nhập thiếu OTP bị yêu cầu MFA; đăng nhập đúng mật khẩu + OTP; chưa đăng ký MFA thì bị chặn chức năng đặc quyền; thu hồi MFA cũng cần step-up"
+  ],
+  [
+   "FR-180",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống yêu cầu xác thực lại (step-up) trước các thao tác quan trọng: sửa/xóa dữ liệu gốc, phê duyệt hoặc xác nhận phương án, xuất báo cáo, thao tác sao lưu/khôi phục; ghi nhận kết quả xác thực.",
+   "Đã có",
+   "Áp dụng: duyệt/từ chối phương án, quản lý người dùng, cấu hình, sao lưu; bật bắt buộc bằng stepup_enforce [đã kiểm thử tự động]",
+   "Đã xong",
+   "step-up OTP đúng; thao tác quan trọng thiếu step-up bị chặn; step-up chỉ dùng một lần; step-up sai hành động bị từ chối; mã step-up giả bị từ chối; step-up OTP sai: không đạt (có ghi nhận)"
+  ],
+  [
+   "FR-181",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống ghi nhận nhật ký mỗi lần gọi dịch vụ bên ngoài (bản đồ, định tuyến): thời điểm, dịch vụ, kết quả, thời gian phản hồi, lỗi; áp dụng cơ chế dự phòng khi dịch vụ không phản hồi.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "FR-182",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống cho phép người có thẩm quyền chạy sao lưu và thực hiện khôi phục từ bản sao lưu.",
+   "Đã có",
+   "Sao lưu từ giao diện; khôi phục bằng main.py --restore (do người vận hành nền tảng, vì bản sao lưu chứa mọi khách hàng) [đã kiểm thử tự động]",
+   "Đã xong",
+   "sao lưu thủ công thành công; khôi phục thật: dữ liệu quay về trước thời điểm hỏng; sau khôi phục: đăng nhập được"
+  ],
+  [
+   "FR-183",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Cao",
+   "Hệ thống cho phép người có thẩm quyền tra cứu nhật ký kiểm toán (người thực hiện, thời gian, loại thao tác, đối tượng, giá trị trước/sau) và lọc theo các tiêu chí này.",
+   "Đã có",
+   "Lọc theo người dùng, thời gian, loại thao tác, đối tượng, từ khóa [đã kiểm thử tự động]",
+   "Đã xong",
+   "lọc nhật ký theo loại thao tác; lọc nhật ký theo đối tượng/thời gian/từ khóa"
+  ],
+  [
+   "FR-184",
+   "9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "Trung bình",
+   "Hệ thống hiển thị lịch sử các lần sao lưu (thời điểm, kết quả, dung lượng) và nhật ký gọi dịch vụ bên ngoài (dịch vụ, kết quả, thời gian phản hồi, lỗi) cho người có thẩm quyền.",
+   "Một phần",
+   "Có lịch sử sao lưu; nhật ký gọi dịch vụ ngoài sẽ hoàn thiện khi có tích hợp GPS/bản đồ (G2) [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "lịch sử sao lưu: kết quả + dung lượng"
+  ]
+ ],
+ "nfr": [
+  [
+   "NFR-001",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải phản hồi các thao tác tra cứu, xem thông tin và cập nhật dữ liệu thông thường trong vòng 2 giây đối với ít nhất 95% yêu cầu trong điều kiện tải kiểm thử.",
+   "Một phần",
+   "Cần đo bằng kiểm thử tải",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-002",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải hoàn thành việc tìm kiếm và lọc dữ liệu trong vòng 3 giây đối với tập dữ liệu kiểm thử có tối đa 10.000 bản ghi.",
+   "Một phần",
+   "Cần đo",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-003",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải hoàn thành việc tổng hợp và tạo báo cáo trong vòng 10 giây đối với tập dữ liệu kiểm thử có tối đa 10.000 bản ghi.",
+   "Một phần",
+   "Cần đo",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-004",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải hoàn thành quá trình tối ưu tuyến đường trong vòng 5 phút đối với bài toán kiểm thử có tối đa 50 đơn hàng và 10 phương tiện trên cấu hình phần cứng được xác định. Cấu hình phần cứng kiểm thử phải được ghi trong kế hoạch kiểm thử; khi hết thời gian giới hạn, bộ giải trả về phương án tốt nhất đã tìm được kèm ghi nhận đã đạt giới hạn thời gian.",
+   "Đã có",
+   "Đo 50 đơn/10 xe: hoàn tất trong giới hạn thời gian cấu hình (mặc định 60 giây khi đo) trên máy kiểm thử (ghi trong tests/solver_report.json); dữ liệu tổng hợp, ma trận Haversine — cần đo lại trên hạ tầng thật [đã kiểm thử tự động]",
+   "Đã xong",
+   "solver: hiệu năng NFR-004: 50 đơn / 10 xe xong ≤ 300 giây"
+  ],
+  [
+   "NFR-005",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải hỗ trợ tối thiểu 10 người dùng đồng thời thực hiện các thao tác mà không gây lỗi xử lý dữ liệu.",
+   "Một phần",
+   "Cần đo",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-006",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải duy trì khả năng xử lý ổn định khi số lượng đơn hàng, phương tiện, tài xế và chuyến vận tải tăng lên trong quá trình sử dụng.",
+   "Chưa",
+   "Đã đo đọc 10.000 đơn; chưa thử tăng đồng thời cả đội xe, tài xế và chuyến",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-007",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải duy trì khả năng phản hồi khi nhiều người dùng đồng thời tra cứu, cập nhật và lập kế hoạch vận tải. Mức phản hồi khi đồng thời áp dụng ngưỡng của NFR-001; NFR-005 quy định số người dùng đồng thời tối thiểu.",
+   "Một phần",
+   "Cần đo",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-008",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải bảo đảm tính nhất quán của dữ liệu khi nhiều người dùng cùng truy cập hoặc cập nhật các bản ghi có liên quan.",
+   "Một phần",
+   "Có ràng buộc CSDL; thiếu khóa lạc quan",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-009",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải duy trì hoạt động ổn định trong thời gian vận hành, hạn chế tình trạng treo, mất phản hồi hoặc tự động dừng hoạt động.",
+   "Một phần",
+   "Cần chạy dài hạn",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-010",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải đạt tỷ lệ sẵn sàng tối thiểu 95% trong thời gian kiểm thử vận hành, không tính thời gian bảo trì đã thông báo trước. Cách đo: tỷ lệ thời gian hệ thống phản hồi thành công trên toàn bộ cửa sổ kiểm thử vận hành liên tục (ghi rõ độ dài cửa sổ trong kế hoạch kiểm thử).",
+   "Chưa",
+   "Cần đo khi chạy thật",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-011",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải có khả năng khôi phục hoạt động sau sự cố phần mềm hoặc gián đoạn kết nối mà không làm mất dữ liệu đã được lưu thành công.",
+   "Một phần",
+   "Giao dịch nguyên tử; cần kiểm tra phục hồi",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-012",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải hỗ trợ sao lưu dữ liệu định kỳ tối thiểu một lần mỗi ngày và khôi phục dữ liệu từ bản sao lưu khi gặp sự cố phần cứng.",
+   "Một phần",
+   "Có sao lưu + khôi phục kiểm chứng; lịch tự động 24h đã cài nhưng chưa quan sát chạy dài hạn [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "sao lưu thủ công thành công; khôi phục thật: dữ liệu quay về trước thời điểm hỏng"
+  ],
+  [
+   "NFR-013",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải có khả năng mở rộng dung lượng lưu trữ và năng lực xử lý khi quy mô dữ liệu và số lượng người dùng tăng lên.",
+   "Chưa",
+   "Cần hạ tầng",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-014",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải tương thích với môi trường phần cứng, hệ điều hành và hệ quản trị cơ sở dữ liệu được lựa chọn triển khai.",
+   "Chưa",
+   "Đã thử Windows và PostgreSQL nhúng; còn Linux, TLS và PostgreSQL riêng",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-015",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải được thiết kế theo cấu trúc dễ bảo trì, cho phép sửa đổi, nâng cấp và bổ sung chức năng mà không ảnh hưởng không cần thiết đến các chức năng hiện có.",
+   "Một phần",
+   "Có cấu trúc mô-đun; cần rà",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "NFR-016",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải hiển thị thông báo kiểm tra và phản hồi sau khi người dùng thực hiện thành công hoặc thất bại một thao tác quan trọng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-017",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải hiển thị thông báo lỗi rõ ràng, dễ hiểu và chỉ ra nguyên nhân hoặc hướng xử lý khi có thể xác định được.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-018",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải hỗ trợ phân trang đối với các danh sách dữ liệu lớn nhằm hạn chế việc tải và hiển thị quá nhiều bản ghi cùng lúc.",
+   "Một phần",
+   "Phân trang phía máy chủ cho đơn hàng, khách hàng, địa điểm, chuyến (giao diện: đơn hàng, khách hàng, địa điểm); các danh sách khác (nhật ký, sự cố, cảnh báo) vẫn giới hạn số dòng [đã kiểm thử tự động]",
+   "G5 Đơn hàng, danh mục, nhập liệu",
+   "phân trang đơn hàng: trả đúng số dòng và tổng; phân trang: các trang không trùng nhau; page_size quá lớn bị từ chối; phân trang danh mục địa điểm; phân trang danh mục khách hàng; phân trang danh sách chuyến"
+  ],
+  [
+   "NFR-019",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải cho phép người dùng sắp xếp dữ liệu theo các trường thông tin phù hợp mà không làm sai lệch dữ liệu gốc.",
+   "Một phần",
+   "Sắp xếp theo nhiều cột qua danh sách trắng, có khóa phụ ổn định, không đổi dữ liệu gốc; áp dụng cho đơn hàng, khách hàng, địa điểm, chuyến [đã kiểm thử tự động]",
+   "G5 Đơn hàng, danh mục, nhập liệu",
+   "sắp xếp theo khối lượng tăng/giảm đúng thứ tự; sắp xếp không làm sai lệch dữ liệu gốc; sắp xếp theo khách hàng; khóa sắp xếp ngoài danh sách trắng bị từ chối"
+  ],
+  [
+   "NFR-020",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải bảo đảm các thao tác lưu dữ liệu có tính nguyên tử, tránh tình trạng dữ liệu chỉ được lưu một phần khi xảy ra lỗi giữa quá trình xử lý.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-021",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải có khả năng xử lý các tác vụ tính toán kéo dài mà không làm gián đoạn không cần thiết các thao tác thông thường khác.",
+   "Đã có",
+   "Tác vụ tối ưu chạy nền, có tiến độ, hủy được, không chạy trùng; thao tác thường vẫn phản hồi (đo độ trễ trong lúc chạy) [đã kiểm thử tự động]",
+   "Đã xong",
+   "gán tự động: nhận yêu cầu, trả về ngay run_id (chạy nền); trong lúc tối ưu chạy nền, thao tác thường vẫn phản hồi nhanh (< 2 giây); hủy lần gán tự động đang chạy"
+  ],
+  [
+   "NFR-022",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải có khả năng phát hiện và thông báo khi quá trình truy xuất dữ liệu từ các dịch vụ bên ngoài, chẳng hạn dịch vụ bản đồ hoặc định tuyến, không thành công.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-023",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải có cơ chế xử lý khi dịch vụ bên ngoài phản hồi chậm hoặc không khả dụng, tránh làm treo toàn bộ hệ thống.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-024",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải lưu trữ và xử lý các giá trị tiền tệ, khối lượng, thể tích, quãng đường và thời gian với độ chính xác phù hợp, hạn chế sai số do chuyển đổi đơn vị hoặc làm tròn. Tiền tệ lưu dạng số thập phân cố định; khối lượng, thể tích có đơn vị đi kèm; quãng đường tính bằng km với tối đa 3 chữ số thập phân.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-025",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải hỗ trợ hiển thị và xử lý dữ liệu tiếng Việt có dấu, ngày giờ và đơn vị đo lường theo định dạng thống nhất.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-026",
+   "I. Performance – Hiệu năng",
+   "Cao",
+   "Hệ thống phải lưu lịch sử các lần sao lưu (thời điểm, kết quả, dung lượng), giữ các bản sao lưu trong số ngày quy định và có kiểm thử khôi phục định kỳ.",
+   "Đã có",
+   "Lưu lịch sử, thời hạn giữ (backup_retention_days), kiểm thử khôi phục vào CSDL tạm, kiểm tra SHA-256 [đã kiểm thử tự động]",
+   "Đã xong",
+   "lịch sử sao lưu: kết quả + dung lượng; kiểm thử khôi phục vào CSDL tạm"
+  ],
+  [
+   "NFR-027",
+   "I. Performance – Hiệu năng",
+   "Trung bình",
+   "Hệ thống phải tiếp nhận dữ liệu vị trí GPS với tốc độ tối thiểu theo kế hoạch kiểm thử (số bản ghi/giây) mà không làm giảm thời gian phản hồi các chức năng khác.",
+   "Một phần",
+   "Đo đồng thời đọc API và ghi GPS theo lô (tests/gps_report.json). Chưa nghiệm thu dài hạn, nhiều thiết bị trên hạ tầng triển khai.",
+   "G6 Bằng chứng đo và hạ tầng",
+   ""
+  ],
+  [
+   "NFR-028",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải yêu cầu người dùng xác thực danh tính bằng tài khoản và mật khẩu trước khi truy cập các chức năng nội bộ; đối với vai trò đặc quyền và các thao tác quan trọng phải bổ sung yếu tố xác thực thứ hai (MFA) theo NFR-036.",
+   "Đã có",
+   "Mật khẩu + MFA cho vai trò đặc quyền [đã kiểm thử tự động]",
+   "Đã xong",
+   "đăng nhập đúng mật khẩu + OTP; sai mật khẩu bị từ chối"
+  ],
+  [
+   "NFR-029",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải hỗ trợ phân quyền truy cập theo vai trò, bảo đảm mỗi người dùng chỉ được sử dụng các chức năng phù hợp với nhiệm vụ được giao.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-030",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải giới hạn quyền xem, thêm, sửa và xóa dữ liệu theo vai trò và phạm vi trách nhiệm của từng người dùng.",
+   "Một phần",
+   "Có theo vai trò; chưa theo phạm vi dữ liệu",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "NFR-031",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải lưu trữ mật khẩu dưới dạng đã băm bằng thuật toán bảo mật phù hợp, không lưu mật khẩu dưới dạng văn bản thuần.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-032",
+   "II. Control – Kiểm soát",
+   "Trung bình",
+   "Hệ thống phải tự động kết thúc phiên đăng nhập khi người dùng không hoạt động trong khoảng thời gian quy định, 30 phút (có thể cấu hình).",
+   "Đã có",
+   "Hết phiên theo session_timeout_min (mặc định 30 phút, cấu hình được) [đã kiểm thử tự động]",
+   "Đã xong",
+   "phiên hết hạn bị từ chối (401); phiên trượt: mỗi yêu cầu cấp token mới (X-Refresh-Token); admin đổi thời gian hết phiên"
+  ],
+  [
+   "NFR-033",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải ghi nhận lịch sử các thao tác quan trọng, bao gồm người thực hiện, thời gian, loại thao tác và dữ liệu bị thay đổi để truy cứu trách nhiệm.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-034",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải kiểm tra và xác thực dữ liệu đầu vào trước khi lưu trữ hoặc xử lý nhằm ngăn chặn dữ liệu sai định dạng, thiếu thông tin hoặc không hợp lệ.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-035",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải bảo vệ cơ sở dữ liệu trước các truy vấn hoặc thao tác trái phép, bao gồm nguy cơ SQL Injection và các hình thức tấn công phổ biến.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-036",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải ngăn chặn việc tự ý xóa hoặc sửa đổi dữ liệu quan trọng bởi người dùng không có thẩm quyền, yêu cầu xác thực đa phương thức trước khi dữ liệu bị sửa đổi hoặc xoá. \"Xác thực đa phương thức\" được hiểu là xác thực đa yếu tố (MFA); các thao tác quan trọng gồm sửa/xóa dữ liệu gốc, phê duyệt hoặc xác nhận phương án, xuất báo cáo, sao lưu/khôi phục.",
+   "Đã có",
+   "Xác thực lại bằng OTP/mật khẩu trước thao tác quan trọng [đã kiểm thử tự động]",
+   "Đã xong",
+   "thao tác quan trọng thiếu step-up bị chặn; step-up OTP đúng"
+  ],
+  [
+   "NFR-037",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải bảo đảm tính toàn vẹn dữ liệu thông qua các ràng buộc khóa chính, khóa ngoại và quy tắc kiểm tra quan hệ dữ liệu phù hợp.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-038",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải kiểm soát việc xác nhận kế hoạch vận tải, bảo đảm chỉ người dùng có thẩm quyền mới được phê duyệt hoặc xác nhận phương án.",
+   "Một phần",
+   "Có quyền xuất riêng; cần kiểm tra phạm vi và vai trò trên toàn bộ báo cáo",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "NFR-039",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải kiểm soát quyền xuất và tải xuống các báo cáo chứa thông tin vận tải, khách hàng và kết quả kinh doanh.",
+   "Đã có",
+   "Quyền xuất riêng theo vai trò; mỗi lần xuất ghi nhật ký (người, báo cáo, định dạng) [đã kiểm thử tự động]",
+   "Đã xong",
+   "người không có quyền xuất bị chặn; mỗi lần xuất báo cáo được ghi nhật ký"
+  ],
+  [
+   "NFR-040",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải bảo vệ thông tin khách hàng, tài xế, phương tiện và dữ liệu kinh doanh khỏi việc truy cập hoặc tiết lộ trái phép.",
+   "Chưa",
+   "Có RLS và phân quyền; chưa nghiệm thu đầy đủ bảo vệ dữ liệu đầu cuối",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "NFR-041",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải ghi nhận các thao tác điều chỉnh phương án vận tải, bao gồm người điều chỉnh, nội dung thay đổi và thời điểm thực hiện.",
+   "Đã có",
+   "Ghi người đề xuất, người duyệt, nội dung và thời điểm [đã kiểm thử tự động]",
+   "Đã xong",
+   "điều phối đề xuất đổi giờ giao; quản lý duyệt điều chỉnh"
+  ],
+  [
+   "NFR-042",
+   "II. Control – Kiểm soát",
+   "Trung bình",
+   "Hệ thống phải kiểm soát việc truy cập và sử dụng dữ liệu sao lưu, chỉ cho phép người có thẩm quyền thực hiện các thao tác này.",
+   "Một phần",
+   "Kiểm tra quyền và xác thực lại một lần; cần nghiệm thu ACL và kho lưu ngoài máy [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "khôi phục thử không được dùng lại phiên sao lưu; kiểm thử khôi phục vào CSDL tạm; sao lưu thủ công cần xác thực lại"
+  ],
+  [
+   "NFR-043",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải kiểm tra quyền truy cập ở phía xử lý nghiệp vụ, không chỉ dựa vào việc ẩn hoặc hiển thị chức năng trên giao diện.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-044",
+   "II. Control – Kiểm soát",
+   "Trung bình",
+   "Hệ thống phải khóa hoặc tạm ngừng đăng nhập trong một khoảng thời gian xác định khi tài khoản có quá nhiều lần nhập sai mật khẩu liên tiếp. Mặc định: 5 lần nhập sai liên tiếp thì tạm khóa 15 phút (có thể cấu hình).",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-045",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải bảo đảm mỗi tài khoản người dùng là duy nhất, không cho phép tạo nhiều tài khoản trùng định danh đăng nhập.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-046",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải kiểm soát việc thay đổi thông tin tài khoản và quyền hạn người dùng, chỉ cho phép người có thẩm quyền thực hiện.",
+   "Một phần",
+   "Có",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "NFR-047",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải ngăn chặn việc xóa các dữ liệu đang được tham chiếu bởi các bản ghi nghiệp vụ quan trọng nếu việc xóa gây mất tính toàn vẹn dữ liệu.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-048",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải kiểm tra tính hợp lệ của trạng thái nghiệp vụ trước khi cho phép thực hiện các thao tác thay đổi trạng thái đơn hàng, chuyến xe và kế hoạch vận tải.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-049",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải bảo đảm một đơn hàng không bị phân công đồng thời cho nhiều phương án vận tải đang có hiệu lực, trừ trường hợp nghiệp vụ cho phép chia tách đơn hàng.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-050",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải kiểm soát các ràng buộc vận tải bắt buộc như tải trọng, thể tích, điều kiện tương thích hàng hóa, giấy phép lái xe và thời gian làm việc của tài xế.",
+   "Một phần",
+   "Tham số giờ lái/nghỉ cấu hình được theo quy định hiện hành; cần đối chiếu pháp lý khi triển khai thực tế [đã kiểm thử tự động]",
+   "Cần nghiệm thu bổ sung",
+   "chuyến dài tự chèn nghỉ qua đêm (Hà Nội–Đà Nẵng); chèn nghỉ 15 phút mỗi 4 giờ lái liên tục; làm tiếp 11 giờ ngay sau chuyến dài: bị coi vi phạm giờ làm/ngày"
+  ],
+  [
+   "NFR-051",
+   "II. Control – Kiểm soát",
+   "Trung bình",
+   "Hệ thống phải yêu cầu ghi nhận lý do khi người dùng hủy đơn hàng, loại bỏ đơn hàng khỏi phương án hoặc thực hiện điều chỉnh quan trọng đối với kế hoạch vận tải.",
+   "Một phần",
+   "Có cho hủy; chưa cho điều chỉnh",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ],
+  [
+   "NFR-052",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải bảo đảm các thay đổi dữ liệu quan trọng có thể được truy vết và đối chiếu với lịch sử thao tác để phục vụ kiểm tra khi xảy ra tranh chấp hoặc sai lệch.",
+   "Đã có",
+   "Có trong MVP; chưa có kiểm thử riêng theo từng FR",
+   "Cần bổ sung bằng chứng",
+   ""
+  ],
+  [
+   "NFR-053",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải giới hạn phạm vi dữ liệu mà mỗi vai trò/đơn vị được xem và thao tác (data scope), kiểm tra ở phía xử lý nghiệp vụ.",
+   "Một phần",
+   "Cô lập theo khách hàng bằng Row-Level Security đã kiểm chứng; chưa có phạm vi dữ liệu theo đơn vị [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "tenant 2 không thấy xe tenant 1; vt_app đặt tenant 2: thấy 0 đơn/0 xe của tenant 1; vt_app không đặt tenant => không thấy dòng nào (fail-closed); vt_app không phải superuser"
+  ],
+  [
+   "NFR-054",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Quyền phê duyệt/xác nhận phương án và quyền xuất báo cáo phải được cấp tách biệt với quyền xem và sửa dữ liệu.",
+   "Một phần",
+   "Kiểm quyền approve và export riêng; cần nghiệm thu ma trận đầy đủ theo từng vai trò và đơn vị [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "điều phối không có quyền duyệt; người không có quyền xuất bị chặn; xuất báo cáo Excel; quản lý xác nhận phương án tốt nhất"
+  ],
+  [
+   "NFR-055",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải mã hóa các cột dữ liệu nhạy cảm (số điện thoại, email khách hàng, số giấy phép lái xe) khi lưu trữ và truyền dữ liệu qua kênh mã hóa (HTTPS).",
+   "Một phần",
+   "Mã hóa AES-256-GCM cột nhạy cảm đã kiểm chứng; HTTPS cấu hình ở lớp proxy khi triển khai (G6) [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "DB: điện thoại/email khách hàng được mã hóa; DB: số điện thoại/GPLX tài xế được mã hóa; API trả dữ liệu giải mã đúng"
+  ],
+  [
+   "NFR-056",
+   "II. Control – Kiểm soát",
+   "Cao",
+   "Hệ thống phải phát hiện xung đột khi nhiều người cùng sửa một bản ghi (khóa lạc quan theo số phiên bản) và thông báo cho người dùng đến sau.",
+   "Một phần",
+   "Kiểm tra phiên bản đơn, khách hàng, địa điểm, trạng thái xe/tài xế và cấu hình. Còn các thao tác trên chuyến. [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "khóa lạc quan: sửa bằng phiên bản cũ bị từ chối (409); sửa khách hàng theo phiên bản; sửa khách hàng bằng phiên bản cũ bị từ chối (409); không ghi đè trạng thái xe với phiên bản cũ; không ghi đè tài xế với phiên bản cũ; không ghi đè tham số với phiên bản cũ"
+  ],
+  [
+   "NFR-057",
+   "II. Control – Kiểm soát",
+   "Trung bình",
+   "Hệ thống phải áp dụng chính sách lưu trữ và lưu trữ lâu dài (retention) cho nhật ký kiểm toán, nhật ký tích hợp và lịch sử vị trí; không cho sửa hoặc xóa nhật ký.",
+   "Một phần",
+   "Cảnh báo theo từng tenant và nguồn; xuất siêu dữ liệu, không tự xóa. Chưa kiểm chứng kho lưu dài hạn. [đã kiểm thử tự động]",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   "lưu trữ: chỉ cảnh báo cho ba nguồn; lưu trữ: điều phối không được xem; lưu trữ: điều phối không được xuất; lưu trữ: đổi riêng thời hạn GPS"
+  ],
+  [
+   "NFR-058",
+   "II. Control – Kiểm soát",
+   "Trung bình",
+   "Hệ thống phải ghi rõ trên giao diện và báo cáo rằng kết quả là kết quả lập kế hoạch, không phải điều phối GPS thời gian thực, và kết quả từ dữ liệu giả lập chỉ chứng minh khả năng của mô hình trong các kịch bản đã xây dựng.",
+   "Một phần",
+   "Có cảnh báo trên giao diện lập kế hoạch và báo cáo; cần kiểm tra mọi định dạng xuất",
+   "G1 Nền tảng, bảo mật, đa khách hàng",
+   ""
+  ]
+ ]
+}

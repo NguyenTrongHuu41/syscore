@@ -1,0 +1,17 @@
+# CI: chạy bộ kiểm thử đầu-cuối (chưa được chạy thử trong môi trường phát triển — cần kiểm tra lần đầu trên GitHub)
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: pip install -r requirements.lock
+      - run: python -m unittest test_accounting test_partial_pickup test_production test_retention test_routing test_safety test_scenario
+        env: { PYTHONUTF8: '1', PYTHONPATH: tests, VT_TEST_SCENARIO: '1' }
+      - run: cd frontend && npm ci && npm run build && cd .. && rm -rf web && cp -r frontend/out web
+      - run: python main.py --test --no-browser

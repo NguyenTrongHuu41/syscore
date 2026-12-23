@@ -1,0 +1,2068 @@
+{
+ "fr": [
+  {
+   "code": "FR-001",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 1–2",
+   "desc": "Hệ thống phải cho phép nhân viên điều phối tạo hồ sơ đơn hàng vận tải mới và ghi nhận ngày tiếp nhận, người tiếp nhận cùng nguồn yêu cầu vận chuyển.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-002",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống phải cho phép nhập thông tin khách hàng gồm tên cá nhân/doanh nghiệp, số điện thoại, email và địa chỉ liên hệ để liên kết khách hàng với đơn hàng; cho phép nhập thông tin hàng hóa gồm tên hàng, loại hàng, số lượng, trọng lượng, thể tích và kích thước kiện hàng phục vụ việc xác định nhu cầu vận chuyển; cho phép nhập địa chỉ điểm lấy hàng và điểm giao hàng của đơn hàng, bao gồm thông tin địa chỉ chi tiết và tỉnh/thành phố; cho phép nhập thời gian dự kiến lấy hàng và thời gian dự kiến giao hàng, bao gồm ngày giờ hoặc khoảng thời gian khách hàng yêu cầu. Hệ thống phải cho phép nhập loại/kích thước container và khoảng thời gian cho phép lấy hàng, giao hàng (từ – đến). Hệ thống phải cho phép nhập mức ưu tiên xử lý của đơn, các khoản thu khác ngoài giá cước (nếu có) và thời gian phục vụ (bốc, dỡ) dự kiến tại điểm lấy và điểm giao.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-003",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống phải cho phép nhập các yêu cầu vận chuyển đặc biệt như loại phương tiện mong muốn, điều kiện bảo quản, yêu cầu xếp dỡ, hàng dễ vỡ hoặc yêu cầu xử lý riêng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-004",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống phải cho phép nhập giá cước vận chuyển đã thỏa thuận hoặc doanh thu dự kiến của đơn hàng để phục vụ việc đánh giá hiệu quả kinh tế ở các hệ chức năng tiếp theo. Hệ thống phải cho phép ghi nhận thêm các khoản thu khác ngoài giá cước vận chuyển (nếu có).",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-005",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống phải cho phép nhập ghi chú và tài liệu liên quan đến đơn hàng, chẳng hạn hướng dẫn giao nhận, yêu cầu chứng từ hoặc thông tin bổ sung của khách hàng.",
+   "prio": "Trung bình",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-006",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 1",
+   "desc": "Hệ thống cho phép đánh dấu khách hàng ngừng giao dịch; khách hàng ngừng giao dịch không được chọn khi tạo đơn mới nhưng dữ liệu và lịch sử đơn được giữ nguyên.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-007",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống phải kiểm tra các trường thông tin bắt buộc của đơn hàng trước khi cho phép lưu, bao gồm thông tin khách hàng, hàng hóa, điểm lấy hàng, điểm giao hàng và thời gian vận chuyển; kiểm tra tính hợp lệ của dữ liệu nhập vào, bao gồm định dạng số điện thoại, email, giá trị trọng lượng, thể tích, số lượng và định dạng ngày giờ; tính logic giữa các thông tin vận chuyển, chẳng hạn thời gian giao hàng không được sớm hơn thời gian lấy hàng và điểm lấy hàng không được để trống hoặc trùng điểm giao hàng khi nghiệp vụ không cho phép. Hệ thống phải kiểm tra đơn vị tính (khối lượng, thể tích) và, đối với vận tải container, loại/kích thước container.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-008",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống phải tự động tạo mã đơn hàng duy nhất cho mỗi đơn hàng hợp lệ nhằm phục vụ việc nhận diện, tra cứu và liên kết dữ liệu giữa các hệ chức năng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-009",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống phải lưu thông tin đơn hàng hợp lệ vào cơ sở dữ liệu và gán trạng thái ban đầu là \"Chờ phân công\" sau khi đơn hàng được tiếp nhận thành công. Hệ thống phải quản lý việc thay đổi trạng thái đơn hàng theo vòng đời thống nhất và ma trận chuyển trạng thái hợp lệ tại Phụ lục A (xem FR-129, FR-131).",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-010",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống phải cho phép người dùng có thẩm quyền cập nhật thông tin đơn hàng và lưu lại nội dung thay đổi, người thực hiện và thời điểm cập nhật.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-011",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống phải cho phép người dùng có thẩm quyền hủy đơn hàng chưa hoàn thành, đồng thời ghi nhận lý do hủy, người thực hiện và thời điểm hủy. Khi hủy đơn đang thuộc chuyến xe hoặc phương án vận chuyển, hệ thống phải giải phóng đơn khỏi chuyến/phương án đó và thông báo cho điều phối viên.",
+   "prio": "Trung bình",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-012",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả và thông tin hệ thống cung cấp",
+   "step": "Bước 6",
+   "desc": "Hệ thống phải hiển thị danh sách đơn hàng vận tải với các thông tin cơ bản gồm mã đơn hàng, khách hàng, điểm lấy hàng, điểm giao hàng, ngày tiếp nhận và trạng thái hiện tại; cho phép người dùng tra cứu và lọc đơn hàng theo mã đơn, tên khách hàng, khoảng thời gian, trạng thái, tỉnh/thành phố lấy hàng và tỉnh/thành phố giao hàng",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-013",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả và thông tin hệ thống cung cấp",
+   "step": "Bước 6",
+   "desc": "Hệ thống phải hiển thị thông tin chi tiết của một đơn hàng, bao gồm thông tin khách hàng, hàng hóa, địa điểm, thời gian, yêu cầu vận chuyển, giá cước, ghi chú và lịch sử cập nhật.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-014",
+   "sys": "HỆ CHỨC NĂNG 1: QUẢN LÝ ĐƠN HÀNG VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả và thông tin hệ thống cung cấp",
+   "step": "Bước 6",
+   "desc": "Hệ thống phải cung cấp danh sách các đơn hàng đang ở trạng thái chờ phân công, kèm thông tin về hàng hóa, điểm lấy/giao và thời gian yêu cầu để làm dữ liệu đầu vào cho các hệ lập kế hoạch và ghép đơn.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-015",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 1–2",
+   "desc": "Hệ thống phải cho phép nhân viên quản lý đội xe tạo hồ sơ phương tiện mới, bao gồm mã phương tiện, biển số, loại xe và thông tin nhận diện phương tiện; cho phép nhập thông số kỹ thuật của phương tiện, bao gồm tải trọng tối đa, thể tích thùng xe, chiều dài, chiều rộng và chiều cao thùng xe; cho phép nhập các đặc tính vận hành của phương tiện, bao gồm loại hàng có thể chuyên chở, mức tiêu hao nhiên liệu dự kiến và chi phí vận hành trên mỗi kilomet. Hệ thống phải cho phép nhập định mức chi phí trên mỗi km riêng của phương tiện (nếu có) và các năng lực/thiết bị đặc thù của xe (ví dụ thùng lạnh, thiết bị nâng hạ).",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-016",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 1–2",
+   "desc": "Hệ thống phải cho phép nhập hồ sơ tài xế, bao gồm mã tài xế, họ tên, số điện thoại, địa chỉ liên hệ và thông tin nhận diện cần thiết.Hệ thống phải cho phép nhập thông tin giấy phép lái xe của tài xế, bao gồm số giấy phép, hạng giấy phép và ngày hết hạn. Hồ sơ tài xế gồm cả số định danh cá nhân và có thể liên kết với tài khoản đăng nhập nếu tài xế tự cập nhật trạng thái.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-017",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống phải cho phép nhập lịch làm việc, thời gian nghỉ và khoảng thời gian tài xế có thể tham gia vận tải. Lịch làm việc và nghỉ được ghi nhận theo ngày và theo ca (cả ngày, sáng, chiều, đêm) kèm giờ bắt đầu, giờ kết thúc.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-018",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống phải cho phép nhập thông tin bảo dưỡng, sửa chữa phương tiện, bao gồm ngày thực hiện, nội dung bảo dưỡng, thời gian dự kiến hoàn thành và thời điểm bảo dưỡng tiếp theo.",
+   "prio": "Trung bình",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-019",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống phải kiểm tra tính đầy đủ của hồ sơ phương tiện trước khi lưu, bao gồm mã xe, biển số, loại xe, tải trọng và các thông số kỹ thuật bắt buộc; kiểm tra tính hợp lệ của thông tin phương tiện, bao gồm tính duy nhất của biển số, giá trị tải trọng, thể tích và kích thước thùng xe.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-020",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống phải kiểm tra tính đầy đủ và hợp lệ của hồ sơ tài xế, bao gồm thông tin cá nhân, số giấy phép, hạng giấy phép và ngày hết hạn. ",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-021",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống phải đối chiếu hạng giấy phép lái xe với loại phương tiện mà tài xế được phép điều khiển, đồng thời xác định giấy phép còn hiệu lực hay đã hết hạn.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-022",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống phải cho phép cập nhật tình trạng hoạt động của phương tiện theo các trạng thái như sẵn sàng, đang thực hiện chuyến, đang bảo dưỡng, hư hỏng hoặc ngừng hoạt động.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-023",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống phải xác định khả năng sẵn sàng của tài xế dựa trên lịch làm việc, thời gian nghỉ và các khoảng thời gian đã được ghi nhận là bận.  Hệ thống phải cập nhật trạng thái hồ sơ tài xế theo các trạng thái như sẵn sàng, đang thực hiện chuyến, nghỉ phép, tạm ngừng hoạt động hoặc không đủ điều kiện lái xe.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-024",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu và nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống phải ghi nhận lịch sử bảo dưỡng, sửa chữa và cập nhật thời gian xe dự kiến có thể hoạt động trở lại sau khi bảo dưỡng.",
+   "prio": "Trung bình",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-025",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.3. Nhóm Output – Kết quả và thông tin hệ thống cung cấp",
+   "step": "Bước 5–6",
+   "desc": "Hệ thống phải hiển thị danh sách phương tiện cùng các thông tin cơ bản gồm mã xe, biển số, loại xe, tải trọng tối đa, thể tích thùng xe và tình trạng hoạt động; cho phép tra cứu và lọc phương tiện theo loại xe, tải trọng, thể tích, loại hàng phù hợp và tình trạng hoạt động.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-026",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.3. Nhóm Output – Kết quả và thông tin hệ thống cung cấp",
+   "step": "Bước 5–6",
+   "desc": "Hệ thống phải hiển thị danh sách tài xế cùng thông tin cơ bản gồm mã tài xế, họ tên, hạng giấy phép, thời hạn giấy phép và tình trạng hoạt động.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-027",
+   "sys": "HỆ CHỨC NĂNG 2: QUẢN LÝ PHƯƠNG TIỆN VÀ TÀI XẾ",
+   "grp": "3.3. Nhóm Output – Kết quả và thông tin hệ thống cung cấp",
+   "step": "Bước 5–6",
+   "desc": "Hệ thống phải cung cấp danh sách phương tiện và tài xế đủ điều kiện, có khả năng sẵn sàng trong khoảng thời gian được yêu cầu để làm dữ liệu đầu vào cho các hệ lập kế hoạch và tối ưu vận tải.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-028",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận danh sách đơn hàng hợp lệ đang chờ lập kế hoạch, bao gồm mã đơn, thông tin hàng hóa, địa điểm lấy và giao hàng, thời gian yêu cầu; tiếp nhận thông tin tọa độ hoặc địa chỉ lấy hàng và giao hàng của từng đơn hàng; tiếp nhận thông tin khối lượng, thể tích, loại hàng hóa và yêu cầu vận chuyển đặc biệt của đơn hàng. ",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-029",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống tiếp nhận danh sách phương tiện có khả năng sẵn sàng hoạt động, bao gồm tải trọng, thể tích, loại xe và tình trạng phương tiện; tiếp nhận thông tin tài xế, bao gồm hạng giấy phép lái xe, thời hạn giấy phép, lịch làm việc và tình trạng sẵn sàng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-030",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 3",
+   "desc": "Hệ thống tiếp nhận thời điểm bắt đầu lập kế hoạch, địa điểm xuất phát và địa điểm kết thúc dự kiến của phương tiện; tiếp nhận các điều kiện lập kế hoạch do người điều phối thiết lập, bao gồm giới hạn thời gian vận chuyển, thời gian làm việc của tài xế và các yêu cầu ưu tiên.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-031",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 4",
+   "desc": "Hệ thống tiếp nhận dữ liệu bản đồ và mạng lưới đường bộ từ nguồn bản đồ được tích hợp để xác định vị trí và kết nối giữa các địa điểm.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-032",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 1",
+   "desc": "Hệ thống kiểm tra tính hợp lệ của đơn hàng trước khi đưa vào lập kế hoạch, loại trừ đơn hàng đã hủy, đã phân công hoặc thiếu thông tin bắt buộc.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-033",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 2",
+   "desc": "Hệ thống kiểm tra điều kiện phương tiện, bao gồm tải trọng, thể tích, loại hàng hóa được phép vận chuyển và tình trạng hoạt động; kiểm tra điều kiện tài xế, bao gồm hạng giấy phép, thời hạn giấy phép, lịch làm việc và khả năng đáp ứng thời gian vận chuyển.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-034",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống kiểm tra tính đầy đủ và hợp lệ của địa điểm xuất phát, địa điểm kết thúc, thời gian bắt đầu và các điều kiện lập kế hoạch.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-035",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống chuyển đổi địa chỉ thành tọa độ địa lý hoặc xác định tọa độ tương ứng với các địa điểm lấy và giao hàng. Hệ thống phải chuẩn hóa địa chỉ trước khi xác định tọa độ và cảnh báo khi địa chỉ không xác định được tọa độ.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-036",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống xây dựng ma trận khoảng cách và thời gian di chuyển giữa các địa điểm dựa trên mạng lưới đường bộ.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-037",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống xác định phương tiện và tài xế phù hợp với từng đơn hàng dựa trên tải trọng, thể tích, loại hàng hóa, giấy phép và tình trạng sẵn sàng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-038",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống phân bổ các đơn hàng cho phương tiện, đảm bảo mỗi đơn hàng chỉ được phân bổ cho một phương án vận chuyển đã xác nhận.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-039",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống xác định thứ tự các điểm lấy hàng và giao hàng, đảm bảo điểm lấy hàng của đơn phải được thực hiện trước điểm giao hàng tương ứng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-040",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống tối ưu thứ tự di chuyển và phân bổ đơn hàng nhằm giảm tổng quãng đường hoặc thời gian di chuyển của các phương tiện, đồng thời thỏa mãn các ràng buộc vận chuyển.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-041",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống kiểm tra các ràng buộc của phương án, bao gồm tải trọng, thể tích, thời gian lấy/giao hàng, thời gian làm việc của tài xế và tính tương thích của hàng hóa.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-042",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 6",
+   "desc": "Hệ thống cho phép người điều phối điều chỉnh phương án đề xuất, bao gồm thay đổi phương tiện, tài xế, đơn hàng hoặc thứ tự điểm dừng; sau điều chỉnh, hệ thống phải kiểm tra lại các ràng buộc.",
+   "prio": "Trung bình",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-043",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 7",
+   "desc": "Hệ thống lưu phương án vận chuyển sau khi được người điều phối xác nhận và ghi nhận người xác nhận, thời điểm xác nhận.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-044",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 2",
+   "desc": "Hệ thống lưu và tái sử dụng khoảng cách, thời gian di chuyển đã tính giữa hai địa điểm để giảm số lần gọi dịch vụ bản đồ, ghi nhận nguồn và thời điểm tính.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-045",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị danh sách đơn hàng được phân bổ cho từng phương tiện trong phương án vận chuyển; hiển thị thông tin phương tiện và tài xế được đề xuất cho từng tuyến vận chuyển.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-046",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị thứ tự các điểm lấy hàng, giao hàng và tuyến đường tương ứng trên bản đồ.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-047",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống cung cấp tổng quãng đường, thời gian di chuyển dự kiến và thời gian đến dự kiến tại các điểm dừng của từng phương tiện; hiển thị mức sử dụng tải trọng và thể tích của phương tiện sau khi được phân bổ đơn hàng.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-048",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị danh sách đơn hàng chưa được phân bổ và nguyên nhân, chẳng hạn không có phương tiện phù hợp, vượt tải trọng hoặc không đáp ứng thời gian giao nhận.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-049",
+   "sys": "HỆ CHỨC NĂNG 3: LẬP KẾ HOẠCH CHIỀU ĐI VÀ TỐI ƯU TUYẾN ĐƯỜNG CHIỀU ĐI",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 7",
+   "desc": "Hệ thống cung cấp kế hoạch chiều đi đã xác nhận, bao gồm phương tiện, tài xế, danh sách đơn hàng, điểm giao cuối cùng và thời gian dự kiến hoàn thành",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-050",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận kế hoạch chiều đi đã xác nhận, bao gồm mã chuyến, phương tiện, tài xế, điểm giao cuối cùng và thời gian dự kiến hoàn thành.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-051",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận thông tin năng lực phương tiện, bao gồm tải trọng, thể tích, loại xe và các điều kiện vận chuyển ; tiếp nhận thông tin về tải trọng và thể tích còn khả dụng sau khi hoàn thành giao hàng chiều đi, bao gồm hàng hóa hoặc thiết bị còn lưu trên xe nếu có.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-052",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 2",
+   "desc": "Hệ thống tiếp nhận điểm kết thúc hành trình chiều về dự kiến, chẳng hạn bãi xe, kho hoặc địa điểm tập kết của doanh nghiệp; tiếp nhận phạm vi tìm kiếm đơn hàng do người điều phối thiết lập, bao gồm bán kính tìm kiếm hoặc hành lang địa lý quanh tuyến đường quay về. Người điều phối cũng thiết lập chiều rộng hành lang, thời gian vận hành tối đa của chuyến và của tài xế, số đơn tối đa mỗi chuyến, mục tiêu tối ưu (lợi nhuận, quãng đường hoặc thời gian), việc cho phép hay không nhiều phương tiện, và danh sách đơn bắt buộc phải có trong phương án; mỗi lần lập kế hoạch được lưu cùng các điều kiện đã sử dụng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-053",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 3",
+   "desc": "Hệ thống tiếp nhận danh sách đơn hàng đang chờ phân công từ Hệ chức năng 1, bao gồm địa điểm lấy hàng, giao hàng, loại hàng, khối lượng, thể tích và thời gian yêu cầu; tiếp nhận các điều kiện tương thích vận chuyển, bao gồm loại hàng hóa được phép chở, yêu cầu bảo quản, phương tiện chuyên dụng và điều kiện xếp dỡ.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-054",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 5",
+   "desc": "Hệ thống tiếp nhận dữ liệu bản đồ và mạng lưới đường bộ để xác định khoảng cách địa lý theo đường bộ, vị trí lấy hàng và hướng di chuyển của đơn hàng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-055",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 1",
+   "desc": "Hệ thống xác định điểm giao hàng cuối cùng và thời gian dự kiến hoàn thành chiều đi làm điểm xuất phát và mốc thời gian tham chiếu cho hành trình chiều về. Hệ thống xác định chuyến chiều đi đủ điều kiện khai thác chiều về và ghi nhận khối lượng, thể tích còn lại của phương tiện sau chiều đi.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-056",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 2",
+   "desc": "Hệ thống xác định khu vực tìm kiếm quanh điểm giao cuối cùng hoặc dọc theo hành trình từ điểm giao cuối cùng đến điểm kết thúc chiều về.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-057",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống lọc các đơn hàng chưa bị hủy, đang chờ phân công và chưa được phân bổ cho phương tiện khác.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-058",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống lọc sơ bộ đơn hàng dựa trên khoảng cách đường bộ từ điểm giao cuối cùng đến điểm lấy hàng, hoặc mức độ gần với hành trình quay về đã xác định.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-059",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống kiểm tra khả năng tương thích giữa loại hàng hóa của đơn hàng và phương tiện, bao gồm yêu cầu bảo quản, hàng dễ vỡ, hàng cần thiết bị chuyên dụng hoặc điều kiện vận chuyển đặc biệt; kiểm tra khối lượng và thể tích của đơn hàng so với tải trọng và thể tích còn khả dụng của phương tiện; kiểm tra điều kiện xếp dỡ, khả năng tiếp nhận hàng và các giới hạn vận chuyển khác của phương tiện.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-060",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống kiểm tra mức độ phù hợp về hướng vận chuyển bằng cách so sánh vị trí giao hàng của đơn hàng với hành trình quay về và điểm kết thúc dự kiến.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-061",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống kiểm tra thời gian lấy hàng và giao hàng của đơn hàng so với thời gian phương tiện có thể bắt đầu hành trình chiều về và thời gian làm việc còn lại của tài xế.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-062",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 6",
+   "desc": "Hệ thống tổng hợp các đơn hàng vượt qua điều kiện sàng lọc và tạo danh sách đơn hàng tiềm năng có thể xem xét ghép vào chuyến về.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-063",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 6",
+   "desc": "Hệ thống tạo các tổ hợp đơn hàng ứng viên sơ bộ, bảo đảm tổng tải trọng và thể tích không vượt quá năng lực còn khả dụng của phương tiện.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-064",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 6",
+   "desc": "Hệ thống ghi nhận lý do loại bỏ hoặc không đề xuất đối với đơn hàng không đáp ứng điều kiện về vị trí, hướng vận chuyển, tải trọng, loại hàng hoặc thời gian.",
+   "prio": "Trung bình",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-065",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 7",
+   "desc": "Hệ thống chuyển dữ liệu các đơn hàng ứng viên, tổ hợp sơ bộ và thông tin chuyến xe chiều đi sang Hệ chức năng 5 để lựa chọn tổ hợp và tối ưu tuyến đường chiều về.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-066",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 2",
+   "desc": "Hệ thống tính quãng đường đi vòng phát sinh và quãng đường chạy rỗng từ điểm giao cuối đến điểm lấy hàng chiều về cho từng đơn ứng viên, không chỉ khoảng cách giữa điểm giao và điểm lấy.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-067",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị danh sách đơn hàng tiềm năng, bao gồm mã đơn, địa điểm lấy hàng, địa điểm giao hàng, loại hàng, khối lượng, thể tích và thời gian yêu cầu; hiển thị thông tin kiểm tra tương thích của từng đơn hàng, bao gồm tình trạng đáp ứng về tải trọng, thể tích, loại hàng và thời gian.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-068",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị các tổ hợp đơn hàng ứng viên sơ bộ cùng tổng khối lượng, tổng thể tích và mức sử dụng năng lực phương tiện.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-069",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị danh sách đơn hàng bị loại khỏi kết quả đề xuất cùng nguyên nhân cụ thể.",
+   "prio": "Trung bình",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-070",
+   "sys": "HỆ CHỨC NĂNG 4:  GHÉP ĐƠN HÀNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 7",
+   "desc": "Hệ thống cung cấp danh sách đơn hàng và tổ hợp ứng viên, thông tin phương tiện, tài xế, điểm xuất phát và điểm kết thúc dự kiến",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-071",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận danh sách đơn hàng ứng viên từ Hệ chức năng 4, bao gồm mã đơn, địa điểm lấy/giao hàng, loại hàng, khối lượng, thể tích và thời gian yêu cầu; tiếp nhận thông tin các tổ hợp đơn hàng ứng viên sơ bộ, bao gồm danh sách đơn trong từng tổ hợp và tổng tải trọng, thể tích tương ứng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-072",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận thông tin phương tiện và tài xế liên quan, bao gồm tải trọng, thể tích còn khả dụng, loại xe, mức tiêu hao nhiên liệu, tình trạng và lịch làm việc.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-073",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận thông tin chuyến chiều đi và hành trình chiều về dự kiến, bao gồm điểm xuất phát chiều về, điểm kết thúc, thời gian bắt đầu và các giới hạn lịch trình; tiếp nhận các điều kiện tối ưu do người điều phối thiết lập, bao gồm phương tiện tham gia, phạm vi thời gian, điểm kết thúc và các yêu cầu vận chuyển bắt buộc.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-074",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 3",
+   "desc": "Hệ thống tiếp nhận thông tin doanh thu dự kiến của từng đơn hàng từ Hệ chức năng 1, bao gồm giá cước vận chuyển và các khoản thu liên quan nếu có.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-075",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "1. Nhóm Input – Dữ liệu đầu vào",
+   "step": "Bước 3",
+   "desc": "Hệ thống tiếp nhận các tham số chi phí ước tính, bao gồm định mức nhiên liệu, giá nhiên liệu, phí cầu đường, chi phí nhân công và các khoản chi phí trực tiếp liên quan.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-076",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 1",
+   "desc": "Hệ thống kiểm tra tính hợp lệ và trạng thái hiện tại của các đơn hàng ứng viên, loại bỏ đơn hàng đã hủy, đã được nhận vận chuyển hoặc không còn khả dụng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-077",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 2",
+   "desc": "Hệ thống xác định các phương tiện và chuyến xe tham gia tối ưu, bao gồm điểm xuất phát, điểm kết thúc và khoảng thời gian có thể thực hiện hành trình chiều về.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-078",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống xây dựng ma trận khoảng cách và thời gian di chuyển giữa điểm xuất phát, điểm lấy hàng, điểm giao hàng và điểm kết thúc của từng phương tiện.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-079",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Hệ thống ước tính chi phí trực tiếp tăng thêm của hành trình dựa trên khoảng cách, thời gian di chuyển, mức tiêu hao nhiên liệu, phí cầu đường và các khoản chi phí liên quan.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-080",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống xác định phương án lựa chọn hoặc không lựa chọn từng đơn hàng ứng viên cho từng phương tiện, bảo đảm mỗi đơn hàng chỉ được phân bổ cho tối đa một phương tiện trong cùng phương án. Đơn hàng không được thuộc đồng thời nhiều phương án vận chuyển đang có hiệu lực (trừ trường hợp nghiệp vụ cho phép chia tách đơn).",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-081",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống xác định thứ tự các điểm lấy hàng và giao hàng trên từng tuyến chiều về, bảo đảm điểm lấy hàng được thực hiện trước điểm giao hàng tương ứng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-082",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống kiểm tra ràng buộc tải trọng, thể tích và tính tương thích hàng hóa trên từng phương tiện theo trình tự thực hiện các điểm lấy và giao hàng; kiểm tra tính liên tục của lịch trình nhiều chuyến, bảo đảm một phương tiện không được phân bổ vào các hành trình có thời gian chồng lấn và phải có đủ thời gian di chuyển giữa các chuyến.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-083",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống kiểm tra ràng buộc thời gian lấy hàng, giao hàng, thời gian phục vụ tại điểm dừng và giới hạn làm việc của tài xế.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-084",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống giải bài toán tối ưu đồng thời việc lựa chọn đơn hàng, phân bổ phương tiện và sắp xếp thứ tự tuyến đường chiều về trong phạm vi nhiều phương tiện, nhiều chuyến. Phạm vi MVP: một phương tiện, một đến hai đơn hàng chiều về; nhiều phương tiện, nhiều chuyến là phạm vi mở rộng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-085",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống tính doanh thu dự kiến từ các đơn hàng được lựa chọn trong từng phương án vận chuyển.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-086",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống tính lợi nhuận đóng góp ước tính của từng phương án bằng doanh thu dự kiến trừ chi phí trực tiếp tăng thêm ước tính.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-087",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 5",
+   "desc": "Hệ thống loại các phương án vi phạm ràng buộc vận chuyển, sau đó so sánh và xếp hạng các phương án còn lại theo thứ tự: tính khả thi, lợi nhuận đóng góp ước tính, quãng đường phát sinh, thời gian hoàn thành và mức độ phù hợp với hành trình quay về.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-088",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 2–3",
+   "desc": "Hệ thống tiếp nhận sự kiện thay đổi (đơn mới, đơn bị hủy, đơn được phương tiện khác nhận, xe trễ, đổi vị trí, sự cố phương tiện), kiểm tra lại tính hợp lệ của phương án đang đề xuất, loại phương án không còn khả thi, tính lại danh sách phương án và thông báo cho điều phối viên; phương án mới chỉ có hiệu lực sau khi người có thẩm quyền xác nhận.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-089",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 3",
+   "desc": "Khi đơn hàng chiều về đã ghép bị hủy, hệ thống đề xuất phương án dự phòng (đơn thay thế khả thi hoặc quay về không tải) và so sánh với phương án đang thực hiện.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-090",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Hệ thống cho phép người có thẩm quyền xác nhận hoặc từ chối phương án chiều về; khi từ chối phải ghi lý do, và phương án bị từ chối không được dùng cho chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-091",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "2. Nhóm Process – Xử lý nghiệp vụ",
+   "step": "Bước 4",
+   "desc": "Khi xác nhận ghép đơn chiều về, hệ thống kiểm tra lại trạng thái đơn và khóa đơn bằng một thao tác có kiểm soát để hai phương tiện không thể cùng nhận một đơn.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-092",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị danh sách đơn hàng được lựa chọn và đơn hàng không được lựa chọn trong phương án tối ưu, kèm thông tin phân bổ theo phương tiện; hiển thị phương tiện và tài xế được đề xuất cho từng hành trình chiều về; hiển thị thứ tự các điểm lấy hàng, giao hàng và tuyến đường tương ứng trên bản đồ cho từng phương tiện; hiển thị tổng quãng đường, thời gian dự kiến, thời gian đến từng điểm dừng và mức sử dụng tải trọng, thể tích của mỗi phương tiện.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-093",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị doanh thu dự kiến, chi phí trực tiếp tăng thêm ước tính và lợi nhuận đóng góp ước tính của từng phương án.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-094",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị các đơn hàng không được lựa chọn và nguyên nhân, bao gồm không phù hợp về thời gian, sức chứa, hướng vận chuyển hoặc không làm tăng hiệu quả kinh tế của phương án.",
+   "prio": "Trung bình",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-095",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 7",
+   "desc": "Hệ thống lưu và cung cấp phương án chiều về đã được xác nhận, bao gồm đơn hàng, phương tiện, tài xế, tuyến đường, doanh thu và chi phí ước tính ",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-096",
+   "sys": "HỆ CHỨC NĂNG 5: TỐI ƯU TUYẾN ĐƯỜNG CHIỀU VỀ",
+   "grp": "3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 4",
+   "desc": "Hệ thống giải thích lý do chọn hoặc loại từng phương án (ràng buộc bị vi phạm, lợi ích tăng thêm, quãng đường phát sinh, mức đáp ứng thời gian).",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-097",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận thông tin chuyến xe đã được xác nhận, bao gồm mã chuyến, phương tiện, tài xế, thời gian và lộ trình; tiếp nhận danh sách đơn hàng chiều về được phân công cho từng chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-098",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống tiếp nhận giá cước vận chuyển đã thỏa thuận của từng đơn hàng để xác định doanh thu dự kiến.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-099",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống tiếp nhận định mức tiêu hao nhiên liệu và chi phí vận hành trên mỗi kilômét của từng phương tiện.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-100",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống cho phép nhập hoặc cập nhật giá nhiên liệu, phí cầu đường và các đơn giá chi phí vận tải áp dụng trong kỳ. Mỗi đơn giá có thời gian hiệu lực (từ ngày – đến ngày) và có thể áp dụng cho một loại xe hoặc cho tất cả loại xe.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-101",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống cho phép ghi nhận chi phí phát sinh của chuyến xe, bao gồm nhiên liệu thực tế, phí cầu đường, bốc dỡ, phí chờ, nhân công và các khoản khác. Mỗi khoản chi phí được ghi kèm số chứng từ, người ghi nhận và được đánh dấu nếu là chi phí phát sinh thêm do nhận đơn chiều về.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-102",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống tiếp nhận dữ liệu thực tế sau khi chuyến xe hoàn thành, bao gồm quãng đường thực tế, thời gian thực hiện, doanh thu thực nhận và chứng từ chi phí.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-103",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống xác định doanh thu dự kiến của phương án bằng cách tổng hợp giá cước của các đơn hàng được phân công.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-104",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống phân loại chi phí thành chi phí nhiên liệu, phí cầu đường, nhân công, bốc dỡ, phí chờ và các khoản chi phí trực tiếp khác.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-105",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống tính chi phí nhiên liệu dự kiến dựa trên quãng đường, định mức tiêu hao nhiên liệu của phương tiện và giá nhiên liệu; tính tổng chi phí trực tiếp dự kiến của phương án vận chuyển từ các khoản chi phí thành phần.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-106",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 4",
+   "desc": "Hệ thống tính lợi nhuận đóng góp dự kiến bằng doanh thu dự kiến trừ chi phí trực tiếp dự kiến; tính các chỉ tiêu kinh tế bổ sung gồm chi phí trên mỗi kilômét, doanh thu trên mỗi kilômét và tỷ lệ lợi nhuận đóng góp trên doanh thu.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-107",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống xây dựng phương án cơ sở quay về rỗng để làm căn cứ so sánh với phương án có ghép đơn chiều về; xác định chi phí của phương án quay về rỗng dựa trên lộ trình quay về và các khoản chi phí trực tiếp tương ứng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-108",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống tính doanh thu tăng thêm, chi phí tăng thêm và lợi nhuận đóng góp tăng thêm khi phương tiện nhận đơn hàng chiều về.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-109",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống tính số kilômét chạy rỗng được giảm thiểu và mức độ cải thiện hiệu quả khai thác phương tiện so với phương án cơ sở.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-110",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống tính toán lại doanh thu, chi phí và lợi nhuận đóng góp dựa trên dữ liệu thực tế sau khi chuyến xe hoàn thành.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-111",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống so sánh chi phí thực tế với chi phí dự kiến theo từng khoản mục và xác định mức chênh lệch.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-112",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống cho phép ghi nhận nguyên nhân chênh lệch chi phí, chẳng hạn phát sinh quãng đường, giá nhiên liệu thay đổi, thời gian chờ hoặc chi phí bốc dỡ tăng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-113",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống phân biệt chi phí phát sinh thêm do nhận đơn chiều về với các chi phí đã phát sinh hoặc phải chịu dù phương tiện quay về rỗng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-114",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 4",
+   "desc": "Hệ thống hiển thị bảng tổng hợp doanh thu, chi phí trực tiếp và lợi nhuận đóng góp dự kiến của từng chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-115",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 5",
+   "desc": "Hệ thống hiển thị bảng so sánh phương án quay về rỗng và phương án có ghép đơn chiều về, bao gồm doanh thu, chi phí và lợi nhuận đóng góp; hiển thị mức lợi nhuận đóng góp tăng thêm và số kilômét chạy rỗng được giảm thiểu khi khai thác đơn hàng chiều về.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-116",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị báo cáo đối chiếu giữa chi phí dự kiến và chi phí thực tế theo từng khoản mục.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-117",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị kết quả kinh tế thực tế của chuyến xe sau khi hoàn thành, bao gồm doanh thu, chi phí trực tiếp và lợi nhuận đóng góp.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-118",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 7",
+   "desc": "Hệ thống lưu trữ và cung cấp dữ liệu kinh tế đã tổng hợp cho chức năng 8 để xây dựng dashboard và báo cáo quản trị.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-119",
+   "sys": "HỆ CHỨC NĂNG 6: QUẢN LÝ CHI PHÍ VÀ ĐÁNH GIÁ HIỆU QUẢ KINH TẾ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 4",
+   "desc": "Hệ thống so sánh Phương án A (điều phối thông thường, không khai thác chiều về) và Phương án B (có tối ưu chiều đi/về) trên cùng tập đơn, phương tiện, tải trọng, chi phí đơn vị, điều kiện thời gian và phạm vi tính toán; hỗ trợ chạy theo kịch bản.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-120",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận thông tin chuyến xe đã được xác nhận, bao gồm mã chuyến, phương tiện, tài xế, lộ trình và thời gian dự kiến;  tiếp nhận danh sách đơn hàng được phân công cho chuyến xe, bao gồm thứ tự lấy hàng và giao hàng; tiếp nhận các mốc thời gian dự kiến tại điểm lấy hàng, điểm giao hàng và thời gian hoàn thành chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-121",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống tiếp nhận thông tin cập nhật trạng thái chuyến xe từ nhân viên điều phối hoặc tài xế; tiếp nhận thời gian thực tế đến và rời từng điểm lấy hàng, giao hàng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-122",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống tiếp nhận kết quả giao hàng, bao gồm giao thành công, giao không thành công, giao một phần hoặc bị từ chối nhận hàng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-123",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống tiếp nhận thông tin sự cố trong quá trình vận chuyển, bao gồm loại sự cố, thời điểm, địa điểm và nội dung mô tả.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-124",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống tiếp nhận hình ảnh, biên bản hoặc thông tin xác nhận giao nhận hàng hóa nếu có Hệ thống ghi nhận tên người xác nhận nhận hàng, thời điểm xác nhận và người tải chứng từ lên.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-125",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống tiếp nhận thông tin điều chỉnh kế hoạch vận chuyển đã được người có thẩm quyền xác nhận, chẳng hạn thay đổi thời gian giao hàng hoặc thứ tự điểm dừng. Hệ thống phải bắt buộc ghi nhận lý do điều chỉnh.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-126",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống tiếp nhận bản ghi vị trí phương tiện từ nguồn bên ngoài (mã xe, vĩ độ, kinh độ, tốc độ nếu có, thời điểm ghi nhận). Thiết bị phần cứng và nhà cung cấp GPS nằm ngoài phạm vi hệ thống.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-127",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống khởi tạo hồ sơ theo dõi cho từng chuyến xe và liên kết các đơn hàng thuộc chuyến xe đó; thiết lập trạng thái ban đầu của chuyến xe và đơn hàng dựa trên trạng thái kế hoạch đã xác nhận.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-128",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3–5",
+   "desc": "Hệ thống quản lý trạng thái chuyến xe theo các giai đoạn: Chờ khởi hành, Đang vận chuyển, Tạm dừng, Hoàn thành, Có sự cố và Đã hủy. Chuyến xe không có trạng thái \"Nháp\". Chuyến chỉ được hủy khi chưa khởi hành; khi hủy chuyến, các đơn hàng thuộc chuyến được giải phóng về trạng thái phù hợp theo Phụ lục A.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-129",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3–5",
+   "desc": "Hệ thống quản lý trạng thái đơn hàng theo vòng đời tại Phụ lục A, gồm: Chờ phân công, Đã phân công, Đã ghép chiều về, Chờ lấy hàng, Đang lấy hàng, Đã lấy hàng, Đang giao hàng, Giao thành công, Giao một phần, Giao không thành công và Đã hủy.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-130",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3–5",
+   "desc": "Hệ thống ghi nhận thời điểm và người thực hiện mỗi lần cập nhật trạng thái của chuyến xe hoặc đơn hàng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-131",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3–5",
+   "desc": "Hệ thống kiểm tra tính hợp lệ của chuyển đổi trạng thái, không cho phép chuyển sang trạng thái không phù hợp với trình tự nghiệp vụ.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-132",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 4",
+   "desc": "Hệ thống xác định tiến độ thực hiện tại từng điểm lấy hàng và giao hàng dựa trên trạng thái và thời gian thực tế được cập nhật.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-133",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống ghi nhận kết quả giao hàng và yêu cầu bổ sung lý do khi giao hàng không thành công hoặc chỉ giao được một phần. Đối với giao một phần, hệ thống ghi nhận khối lượng và số lượng thực giao.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-134",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống ghi nhận sự cố vận chuyển, liên kết sự cố với chuyến xe hoặc đơn hàng liên quan và lưu lịch sử xử lý.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-135",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống so sánh thời gian thực tế với thời gian dự kiến tại từng điểm dừng để xác định tình trạng đúng giờ hoặc chậm trễ.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-136",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống xác định các đơn hàng có nguy cơ giao trễ dựa trên thời gian dự kiến, trạng thái hiện tại và tiến độ cập nhật.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-137",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống cập nhật lại các mốc thời gian dự kiến còn lại khi kế hoạch vận chuyển được điều chỉnh và xác nhận.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-138",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 7",
+   "desc": "Hệ thống xác định trạng thái hoàn thành của chuyến xe dựa trên kết quả thực hiện các điểm dừng và đơn hàng thuộc chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-139",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 7",
+   "desc": "Hệ thống lưu trữ lịch sử trạng thái, thời gian thực hiện, kết quả giao nhận và sự cố để phục vụ tra cứu, kiểm tra.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-140",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống cho phép tạm dừng và tiếp tục chuyến xe (ghi lý do, người thực hiện, thời điểm); chuyến Tạm dừng chuyển lại Đang vận chuyển khi tiếp tục.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-141",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống cho phép hủy chuyến xe khi chuyến đang ở trạng thái Chờ khởi hành, Tạm dừng hoặc Có sự cố (bắt buộc lý do và xác thực lại thao tác), ghi lịch sử trạng thái và giải phóng các đơn chưa lấy hàng (Chờ lấy hàng, Đang lấy hàng) về trạng thái Chờ phân công.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-142",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống kiểm tra bản ghi vị trí (tọa độ trong phạm vi hợp lệ, không trùng xe và thời điểm), gắn với chuyến đang thực hiện và lưu lịch sử vị trí.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-143",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 2–4",
+   "desc": "Hệ thống hiển thị danh sách chuyến xe đang thực hiện cùng trạng thái, tài xế, phương tiện và tiến độ hiện tại; hiển thị tiến độ thực hiện từng đơn hàng và các điểm lấy hàng, giao hàng thuộc chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-144",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 5",
+   "desc": "Hệ thống hiển thị danh sách sự cố, đơn hàng giao không thành công và lý do tương ứng.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-145",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống hiển thị cảnh báo các chuyến xe hoặc đơn hàng có nguy cơ chậm trễ hoặc đã chậm trễ so với kế hoạch. Cảnh báo có vòng đời trạng thái (mới, đã xem, đã xử lý) và ghi nhận người xử lý.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-146",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 7",
+   "desc": "Hệ thống hiển thị lịch sử cập nhật trạng thái của từng chuyến xe và đơn hàng.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-147",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 7",
+   "desc": "Hệ thống cung cấp trạng thái hoàn thành, thời gian thực tế và kết quả giao nhận cho chức năng 1, chức năng 6 và chức năng 8.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-148",
+   "sys": "HỆ CHỨC NĂNG 7: THEO DÕI VÀ CẬP NHẬT TRẠNG THÁI VẬN TẢI",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 2–4",
+   "desc": "Hệ thống hiển thị vị trí gần nhất của phương tiện đang thực hiện chuyến và lịch sử vị trí theo chuyến; ghi rõ kế hoạch là kết quả lập kế hoạch, không phải điều phối GPS thời gian thực.",
+   "prio": "Trung bình",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-149",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận dữ liệu đơn hàng, bao gồm mã đơn, khách hàng, địa điểm lấy/giao hàng, giá cước và trạng thái đơn hàng.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-150",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận dữ liệu phương tiện và tài xế, bao gồm loại xe, tải trọng, dung tích, định mức nhiên liệu và tình trạng hoạt động.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-151",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận dữ liệu kế hoạch vận chuyển chiều đi, bao gồm số chuyến, phương tiện, tài xế, lộ trình và quãng đường dự kiến.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-152",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận dữ liệu tìm kiếm và ghép đơn chiều về, bao gồm số lượng đơn được đề xuất, số lượng đơn được lựa chọn và các trường hợp bị loại.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-153",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận dữ liệu tối ưu tuyến đường chiều về, bao gồm phương án được xác nhận, đơn hàng được ghép, phương tiện, lộ trình và kết quả ước tính.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-154",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận dữ liệu doanh thu, chi phí trực tiếp và lợi nhuận đóng góp dự kiến, thực tế của các chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-155",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận dữ liệu trạng thái vận tải, thời gian thực tế, kết quả giao nhận, sự cố và tình trạng hoàn thành chuyến xe.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-156",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 1",
+   "desc": "Hệ thống tiếp nhận tiêu chí lọc và tham số báo cáo do người dùng lựa chọn, bao gồm khoảng thời gian, phương tiện, tài xế, trạng thái và loại chuyến.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-157",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.1. Nhóm Input – Tiếp nhận dữ liệu",
+   "step": "Bước 4",
+   "desc": "Hệ thống cho phép Quản trị hệ thống quản lý mẫu báo cáo (tên, danh sách chỉ tiêu, phạm vi thời gian) để FR-167 sử dụng.",
+   "prio": "Trung bình",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-158",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống kiểm tra tính đầy đủ và hợp lệ của dữ liệu trước khi đưa vào tổng hợp và báo cáo. Phạm vi: kiểm tra trước khi tổng hợp báo cáo (khác FR-007: kiểm tra khi nhập đơn).",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-159",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 2",
+   "desc": "Hệ thống chuẩn hóa dữ liệu theo mã đơn hàng, mã chuyến xe, phương tiện và thời gian để tránh tổng hợp trùng lặp.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-160",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống tổng hợp số lượng đơn hàng theo trạng thái, khoảng thời gian và khách hàng; tổng hợp số lượng chuyến xe theo trạng thái, phương tiện, tài xế và khoảng thời gian.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-161",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống tính tỷ lệ đơn hàng giao thành công và tỷ lệ đơn hàng giao đúng hạn trong kỳ báo cáo.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-162",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống tính tỷ lệ chuyến xe có khai thác đơn hàng chiều về trên tổng số chuyến xe đủ điều kiện khai thác chiều về; tính tỷ lệ chuyến xe quay về rỗng trong nhóm chuyến xe đủ điều kiện so sánh; tổng hợp quãng đường chạy rỗng và quãng đường được giảm thiểu nhờ ghép đơn chiều về. Công thức chuẩn (tài liệu mô tả mục VIII.3): Tỷ lệ chạy rỗng = tổng km chạy rỗng / tổng km vận hành × 100%; Mức giảm = km rỗng trước giải pháp − km rỗng sau giải pháp; Tỷ lệ ghép đơn = số đơn được xác nhận ghép / số đơn được đề xuất × 100%. Quãng đường từ điểm giao cuối đến điểm lấy hàng chiều về vẫn là km chạy rỗng.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-163",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống tổng hợp doanh thu, chi phí trực tiếp và lợi nhuận đóng góp theo chuyến xe, phương tiện và khoảng thời gian; tính tỷ lệ lợi nhuận đóng góp trên doanh thu và các chỉ tiêu chi phí/km, doanh thu/km.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-164",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 3",
+   "desc": "Hệ thống so sánh kết quả vận tải và hiệu quả khai thác chiều về giữa các khoảng thời gian được lựa chọn.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-165",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 4",
+   "desc": "Hệ thống tổng hợp các chỉ tiêu thành dữ liệu hiển thị trên dashboard quản trị.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-166",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 5",
+   "desc": "Hệ thống lọc dữ liệu báo cáo theo các tiêu chí do người dùng lựa chọn.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-167",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.2. Nhóm Process – Xử lý dữ liệu",
+   "step": "Bước 6",
+   "desc": "Hệ thống tổng hợp dữ liệu theo mẫu báo cáo được lựa chọn, bảo đảm các chỉ tiêu và phạm vi thời gian thống nhất.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-168",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 4",
+   "desc": "Hệ thống hiển thị dashboard tổng quan về đơn hàng, chuyến xe, phương tiện, tài xế và tình hình vận hành; hiển thị dashboard chuyên sâu về khai thác chiều về, bao gồm tỷ lệ ghép đơn, tỷ lệ quay về rỗng và quãng đường chạy rỗng giảm được; hiển thị các chỉ tiêu kinh tế gồm doanh thu, chi phí trực tiếp, lợi nhuận đóng góp và lợi nhuận đóng góp tăng thêm.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-169",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 5",
+   "desc": "Hệ thống hiển thị bảng dữ liệu chi tiết theo các điều kiện lọc và cho phép truy cập đến đơn hàng hoặc chuyến xe liên quan.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-170",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 5",
+   "desc": "Hệ thống cho phép xem chi tiết dữ liệu nguồn của chỉ tiêu tổng hợp, bao gồm các chuyến xe hoặc đơn hàng cấu thành chỉ tiêu đó.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-171",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống tạo báo cáo hoạt động vận tải theo ngày, tuần, tháng hoặc khoảng thời gian do người dùng lựa chọn.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-172",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống tạo báo cáo đánh giá hiệu quả ghép đơn chiều về, bao gồm so sánh phương án quay về rỗng và phương án có ghép đơn.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-173",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 6",
+   "desc": "Hệ thống cho phép xuất báo cáo theo định dạng tệp được hỗ trợ, chẳng hạn Excel hoặc PDF.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-174",
+   "sys": "HỆ CHỨC NĂNG 8: DASHBOARD VÀ BÁO CÁO QUẢN TRỊ",
+   "grp": "3.3. Nhóm Output – Kết quả đầu ra",
+   "step": "Bước 7",
+   "desc": "Hệ thống cung cấp các chỉ tiêu và báo cáo theo quyền truy cập của từng nhóm người dùng.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-175",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này xác định dữ liệu quản trị hệ thống cần tiếp nhận: tài khoản, phân quyền, danh mục dùng chung, nhãn nguồn dữ liệu và tham số cấu hình.",
+   "step": "Bước 1",
+   "desc": "Hệ thống cho phép tạo, khóa, mở khóa tài khoản, đặt lại và đổi mật khẩu, gán vai trò và phạm vi dữ liệu cho người dùng; cấu hình quyền xem, thêm, sửa, xóa của từng vai trò theo từng chức năng; chỉ người có thẩm quyền được thực hiện.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-176",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này xác định dữ liệu quản trị hệ thống cần tiếp nhận: tài khoản, phân quyền, danh mục dùng chung, nhãn nguồn dữ liệu và tham số cấu hình.",
+   "step": "Bước 1",
+   "desc": "Hệ thống cho phép quản lý danh mục dùng chung: loại hàng, loại phương tiện, quy tắc tương thích hàng–xe, năng lực phương tiện, hạng giấy phép, khoản mục chi phí, địa điểm (loại điểm: kho, khách hàng, bãi nghỉ, khác; người liên hệ tại điểm; tọa độ), cho phép ngừng sử dụng mà vẫn giữ dữ liệu lịch sử.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-177",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này xác định dữ liệu quản trị hệ thống cần tiếp nhận: tài khoản, phân quyền, danh mục dùng chung, nhãn nguồn dữ liệu và tham số cấu hình.",
+   "step": "Bước 1",
+   "desc": "Hệ thống cho phép gắn nhãn nguồn dữ liệu (thực tế, tham khảo, giả lập) cho đơn hàng, chi phí và kết quả đánh giá, đồng thời quản lý các bộ dữ liệu kịch bản mô phỏng; kết quả từ dữ liệu giả lập phải được ghi rõ.",
+   "prio": "Cao",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-178",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này xác định dữ liệu quản trị hệ thống cần tiếp nhận: tài khoản, phân quyền, danh mục dùng chung, nhãn nguồn dữ liệu và tham số cấu hình.",
+   "step": "Bước 1",
+   "desc": "Hệ thống cho phép cấu hình các tham số hệ thống (thời gian hết phiên, ngưỡng khóa đăng nhập, thời hạn lưu nhật ký, giới hạn thời gian của bộ giải).",
+   "prio": "Trung bình",
+   "type": "Functional – Input"
+  },
+  {
+   "code": "FR-179",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này mô tả các xử lý xác thực, kiểm soát thao tác quan trọng, ghi nhận tích hợp dịch vụ ngoài và sao lưu/khôi phục.",
+   "step": "Bước 1",
+   "desc": "Hệ thống yêu cầu xác thực đa yếu tố (MFA) khi đăng nhập đối với vai trò đặc quyền (quản trị hệ thống, quản lý vận tải, người có quyền phê duyệt), cho phép đăng ký, thay thế và thu hồi yếu tố thứ hai.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-180",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này mô tả các xử lý xác thực, kiểm soát thao tác quan trọng, ghi nhận tích hợp dịch vụ ngoài và sao lưu/khôi phục.",
+   "step": "Bước 1",
+   "desc": "Hệ thống yêu cầu xác thực lại (step-up) trước các thao tác quan trọng: sửa/xóa dữ liệu gốc, phê duyệt hoặc xác nhận phương án, xuất báo cáo, thao tác sao lưu/khôi phục; ghi nhận kết quả xác thực.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-181",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này mô tả các xử lý xác thực, kiểm soát thao tác quan trọng, ghi nhận tích hợp dịch vụ ngoài và sao lưu/khôi phục.",
+   "step": "Bước 2",
+   "desc": "Hệ thống ghi nhận nhật ký mỗi lần gọi dịch vụ bên ngoài (bản đồ, định tuyến): thời điểm, dịch vụ, kết quả, thời gian phản hồi, lỗi; áp dụng cơ chế dự phòng khi dịch vụ không phản hồi.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-182",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này mô tả các xử lý xác thực, kiểm soát thao tác quan trọng, ghi nhận tích hợp dịch vụ ngoài và sao lưu/khôi phục.",
+   "step": "Bước 1",
+   "desc": "Hệ thống cho phép người có thẩm quyền chạy sao lưu và thực hiện khôi phục từ bản sao lưu.",
+   "prio": "Cao",
+   "type": "Functional – Process"
+  },
+  {
+   "code": "FR-183",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này mô tả thông tin quản trị hệ thống cung cấp: nhật ký kiểm toán, lịch sử sao lưu và nhật ký tích hợp.",
+   "step": "Bước 4",
+   "desc": "Hệ thống cho phép người có thẩm quyền tra cứu nhật ký kiểm toán (người thực hiện, thời gian, loại thao tác, đối tượng, giá trị trước/sau) và lọc theo các tiêu chí này.",
+   "prio": "Cao",
+   "type": "Functional – Output"
+  },
+  {
+   "code": "FR-184",
+   "sys": "HỆ CHỨC NĂNG 9: QUẢN TRỊ HỆ THỐNG, BẢO MẬT VÀ DỮ LIỆU DÙNG CHUNG",
+   "grp": "Nhóm này mô tả thông tin quản trị hệ thống cung cấp: nhật ký kiểm toán, lịch sử sao lưu và nhật ký tích hợp.",
+   "step": "Bước 4",
+   "desc": "Hệ thống hiển thị lịch sử các lần sao lưu (thời điểm, kết quả, dung lượng) và nhật ký gọi dịch vụ bên ngoài (dịch vụ, kết quả, thời gian phản hồi, lỗi) cho người có thẩm quyền.",
+   "prio": "Trung bình",
+   "type": "Functional – Output"
+  }
+ ],
+ "nfr": [
+  {
+   "code": "NFR-001",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải phản hồi các thao tác tra cứu, xem thông tin và cập nhật dữ liệu thông thường trong vòng 2 giây đối với ít nhất 95% yêu cầu trong điều kiện tải kiểm thử.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-002",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hoàn thành việc tìm kiếm và lọc dữ liệu trong vòng 3 giây đối với tập dữ liệu kiểm thử có tối đa 10.000 bản ghi.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-003",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hoàn thành việc tổng hợp và tạo báo cáo trong vòng 10 giây đối với tập dữ liệu kiểm thử có tối đa 10.000 bản ghi.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-004",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hoàn thành quá trình tối ưu tuyến đường trong vòng 5 phút đối với bài toán kiểm thử có tối đa 50 đơn hàng và 10 phương tiện trên cấu hình phần cứng được xác định. Cấu hình phần cứng kiểm thử phải được ghi trong kế hoạch kiểm thử; khi hết thời gian giới hạn, bộ giải trả về phương án tốt nhất đã tìm được kèm ghi nhận đã đạt giới hạn thời gian.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-005",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hỗ trợ tối thiểu 10 người dùng đồng thời thực hiện các thao tác mà không gây lỗi xử lý dữ liệu.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-006",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải duy trì khả năng xử lý ổn định khi số lượng đơn hàng, phương tiện, tài xế và chuyến vận tải tăng lên trong quá trình sử dụng.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-007",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải duy trì khả năng phản hồi khi nhiều người dùng đồng thời tra cứu, cập nhật và lập kế hoạch vận tải. Mức phản hồi khi đồng thời áp dụng ngưỡng của NFR-001; NFR-005 quy định số người dùng đồng thời tối thiểu.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-008",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải bảo đảm tính nhất quán của dữ liệu khi nhiều người dùng cùng truy cập hoặc cập nhật các bản ghi có liên quan.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-009",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải duy trì hoạt động ổn định trong thời gian vận hành, hạn chế tình trạng treo, mất phản hồi hoặc tự động dừng hoạt động.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-010",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải đạt tỷ lệ sẵn sàng tối thiểu 95% trong thời gian kiểm thử vận hành, không tính thời gian bảo trì đã thông báo trước. Cách đo: tỷ lệ thời gian hệ thống phản hồi thành công trên toàn bộ cửa sổ kiểm thử vận hành liên tục (ghi rõ độ dài cửa sổ trong kế hoạch kiểm thử).",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-011",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải có khả năng khôi phục hoạt động sau sự cố phần mềm hoặc gián đoạn kết nối mà không làm mất dữ liệu đã được lưu thành công.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-012",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hỗ trợ sao lưu dữ liệu định kỳ tối thiểu một lần mỗi ngày và khôi phục dữ liệu từ bản sao lưu khi gặp sự cố phần cứng.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-013",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải có khả năng mở rộng dung lượng lưu trữ và năng lực xử lý khi quy mô dữ liệu và số lượng người dùng tăng lên.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-014",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải tương thích với môi trường phần cứng, hệ điều hành và hệ quản trị cơ sở dữ liệu được lựa chọn triển khai.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-015",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải được thiết kế theo cấu trúc dễ bảo trì, cho phép sửa đổi, nâng cấp và bổ sung chức năng mà không ảnh hưởng không cần thiết đến các chức năng hiện có.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-016",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hiển thị thông báo kiểm tra và phản hồi sau khi người dùng thực hiện thành công hoặc thất bại một thao tác quan trọng.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-017",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hiển thị thông báo lỗi rõ ràng, dễ hiểu và chỉ ra nguyên nhân hoặc hướng xử lý khi có thể xác định được.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-018",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hỗ trợ phân trang đối với các danh sách dữ liệu lớn nhằm hạn chế việc tải và hiển thị quá nhiều bản ghi cùng lúc.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-019",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải cho phép người dùng sắp xếp dữ liệu theo các trường thông tin phù hợp mà không làm sai lệch dữ liệu gốc.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-020",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải bảo đảm các thao tác lưu dữ liệu có tính nguyên tử, tránh tình trạng dữ liệu chỉ được lưu một phần khi xảy ra lỗi giữa quá trình xử lý.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-021",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải có khả năng xử lý các tác vụ tính toán kéo dài mà không làm gián đoạn không cần thiết các thao tác thông thường khác.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-022",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải có khả năng phát hiện và thông báo khi quá trình truy xuất dữ liệu từ các dịch vụ bên ngoài, chẳng hạn dịch vụ bản đồ hoặc định tuyến, không thành công.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-023",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải có cơ chế xử lý khi dịch vụ bên ngoài phản hồi chậm hoặc không khả dụng, tránh làm treo toàn bộ hệ thống.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-024",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải lưu trữ và xử lý các giá trị tiền tệ, khối lượng, thể tích, quãng đường và thời gian với độ chính xác phù hợp, hạn chế sai số do chuyển đổi đơn vị hoặc làm tròn. Tiền tệ lưu dạng số thập phân cố định; khối lượng, thể tích có đơn vị đi kèm; quãng đường tính bằng km với tối đa 3 chữ số thập phân.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-025",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải hỗ trợ hiển thị và xử lý dữ liệu tiếng Việt có dấu, ngày giờ và đơn vị đo lường theo định dạng thống nhất.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-026",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải lưu lịch sử các lần sao lưu (thời điểm, kết quả, dung lượng), giữ các bản sao lưu trong số ngày quy định và có kiểm thử khôi phục định kỳ.",
+   "prio": "Cao",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-027",
+   "sec": "I. Performance – Hiệu năng",
+   "desc": "Hệ thống phải tiếp nhận dữ liệu vị trí GPS với tốc độ tối thiểu theo kế hoạch kiểm thử (số bản ghi/giây) mà không làm giảm thời gian phản hồi các chức năng khác.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Performance"
+  },
+  {
+   "code": "NFR-028",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải yêu cầu người dùng xác thực danh tính bằng tài khoản và mật khẩu trước khi truy cập các chức năng nội bộ; đối với vai trò đặc quyền và các thao tác quan trọng phải bổ sung yếu tố xác thực thứ hai (MFA) theo NFR-036.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-029",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải hỗ trợ phân quyền truy cập theo vai trò, bảo đảm mỗi người dùng chỉ được sử dụng các chức năng phù hợp với nhiệm vụ được giao.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-030",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải giới hạn quyền xem, thêm, sửa và xóa dữ liệu theo vai trò và phạm vi trách nhiệm của từng người dùng.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-031",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải lưu trữ mật khẩu dưới dạng đã băm bằng thuật toán bảo mật phù hợp, không lưu mật khẩu dưới dạng văn bản thuần.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-032",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải tự động kết thúc phiên đăng nhập khi người dùng không hoạt động trong khoảng thời gian quy định, 30 phút (có thể cấu hình).",
+   "prio": "Trung bình",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-033",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải ghi nhận lịch sử các thao tác quan trọng, bao gồm người thực hiện, thời gian, loại thao tác và dữ liệu bị thay đổi để truy cứu trách nhiệm.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-034",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm tra và xác thực dữ liệu đầu vào trước khi lưu trữ hoặc xử lý nhằm ngăn chặn dữ liệu sai định dạng, thiếu thông tin hoặc không hợp lệ.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-035",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải bảo vệ cơ sở dữ liệu trước các truy vấn hoặc thao tác trái phép, bao gồm nguy cơ SQL Injection và các hình thức tấn công phổ biến.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-036",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải ngăn chặn việc tự ý xóa hoặc sửa đổi dữ liệu quan trọng bởi người dùng không có thẩm quyền, yêu cầu xác thực đa phương thức trước khi dữ liệu bị sửa đổi hoặc xoá. \"Xác thực đa phương thức\" được hiểu là xác thực đa yếu tố (MFA); các thao tác quan trọng gồm sửa/xóa dữ liệu gốc, phê duyệt hoặc xác nhận phương án, xuất báo cáo, sao lưu/khôi phục.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-037",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải bảo đảm tính toàn vẹn dữ liệu thông qua các ràng buộc khóa chính, khóa ngoại và quy tắc kiểm tra quan hệ dữ liệu phù hợp.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-038",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm soát việc xác nhận kế hoạch vận tải, bảo đảm chỉ người dùng có thẩm quyền mới được phê duyệt hoặc xác nhận phương án.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-039",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm soát quyền xuất và tải xuống các báo cáo chứa thông tin vận tải, khách hàng và kết quả kinh doanh.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-040",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải bảo vệ thông tin khách hàng, tài xế, phương tiện và dữ liệu kinh doanh khỏi việc truy cập hoặc tiết lộ trái phép.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-041",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải ghi nhận các thao tác điều chỉnh phương án vận tải, bao gồm người điều chỉnh, nội dung thay đổi và thời điểm thực hiện.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-042",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm soát việc truy cập và sử dụng dữ liệu sao lưu, chỉ cho phép người có thẩm quyền thực hiện các thao tác này.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-043",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm tra quyền truy cập ở phía xử lý nghiệp vụ, không chỉ dựa vào việc ẩn hoặc hiển thị chức năng trên giao diện.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-044",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải khóa hoặc tạm ngừng đăng nhập trong một khoảng thời gian xác định khi tài khoản có quá nhiều lần nhập sai mật khẩu liên tiếp. Mặc định: 5 lần nhập sai liên tiếp thì tạm khóa 15 phút (có thể cấu hình).",
+   "prio": "Trung bình",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-045",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải bảo đảm mỗi tài khoản người dùng là duy nhất, không cho phép tạo nhiều tài khoản trùng định danh đăng nhập.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-046",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm soát việc thay đổi thông tin tài khoản và quyền hạn người dùng, chỉ cho phép người có thẩm quyền thực hiện.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-047",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải ngăn chặn việc xóa các dữ liệu đang được tham chiếu bởi các bản ghi nghiệp vụ quan trọng nếu việc xóa gây mất tính toàn vẹn dữ liệu.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-048",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm tra tính hợp lệ của trạng thái nghiệp vụ trước khi cho phép thực hiện các thao tác thay đổi trạng thái đơn hàng, chuyến xe và kế hoạch vận tải.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-049",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải bảo đảm một đơn hàng không bị phân công đồng thời cho nhiều phương án vận tải đang có hiệu lực, trừ trường hợp nghiệp vụ cho phép chia tách đơn hàng.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-050",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải kiểm soát các ràng buộc vận tải bắt buộc như tải trọng, thể tích, điều kiện tương thích hàng hóa, giấy phép lái xe và thời gian làm việc của tài xế.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-051",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải yêu cầu ghi nhận lý do khi người dùng hủy đơn hàng, loại bỏ đơn hàng khỏi phương án hoặc thực hiện điều chỉnh quan trọng đối với kế hoạch vận tải.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-052",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải bảo đảm các thay đổi dữ liệu quan trọng có thể được truy vết và đối chiếu với lịch sử thao tác để phục vụ kiểm tra khi xảy ra tranh chấp hoặc sai lệch.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-053",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải giới hạn phạm vi dữ liệu mà mỗi vai trò/đơn vị được xem và thao tác (data scope), kiểm tra ở phía xử lý nghiệp vụ.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-054",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Quyền phê duyệt/xác nhận phương án và quyền xuất báo cáo phải được cấp tách biệt với quyền xem và sửa dữ liệu.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-055",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải mã hóa các cột dữ liệu nhạy cảm (số điện thoại, email khách hàng, số giấy phép lái xe) khi lưu trữ và truyền dữ liệu qua kênh mã hóa (HTTPS).",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-056",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải phát hiện xung đột khi nhiều người cùng sửa một bản ghi (khóa lạc quan theo số phiên bản) và thông báo cho người dùng đến sau.",
+   "prio": "Cao",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-057",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải áp dụng chính sách lưu trữ và lưu trữ lâu dài (retention) cho nhật ký kiểm toán, nhật ký tích hợp và lịch sử vị trí; không cho sửa hoặc xóa nhật ký.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Control"
+  },
+  {
+   "code": "NFR-058",
+   "sec": "II. Control – Kiểm soát",
+   "desc": "Hệ thống phải ghi rõ trên giao diện và báo cáo rằng kết quả là kết quả lập kế hoạch, không phải điều phối GPS thời gian thực, và kết quả từ dữ liệu giả lập chỉ chứng minh khả năng của mô hình trong các kịch bản đã xây dựng.",
+   "prio": "Trung bình",
+   "type": "Non-functional – Control"
+  }
+ ]
+}

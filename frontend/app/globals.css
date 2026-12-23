@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+@import "@fontsource-variable/inter/index.css";
+
+/* ========== Design tokens ==========
+   Nguyên tắc (tổng hợp từ NN/g, Refactoring UI, hệ thiết kế Stripe/Linear/Vercel):
+   - Trung tính ngả lạnh làm nền; màu nhấn chỉ cho hành động chính và trạng thái.
+   - Thang cách 4/8px, thang chữ 12–30px, một họ chữ (Inter) + số tabular.
+   - Viền hairline 1px thay cho bóng nặng; 3 cấp độ nổi.  */
+:root {
+  --bg:#F6F7F9; --surface:#FFFFFF; --surface-2:#F1F3F6; --surface-3:#E9ECF1;
+  --line:#E3E6EC; --line-strong:#CDD2DC;
+  --ink:#0F1729; --ink-2:#434D61; --ink-3:#667085;
+  --brand:#3452D9; --brand-hover:#2A44B8; --brand-soft:#ECF0FE; --brand-ink:#2A44B8; --on-brand:#fff;
+  --ok:#0F7A55; --ok-soft:#E4F5EE; --warn:#A8530B; --warn-soft:#FDF1DD; --bad:#BA2F25; --bad-soft:#FCEAE8; --info:#0C6AA6; --info-soft:#E3F2FB;
+  --shadow-1:0 1px 2px rgba(16,24,40,.04), 0 1px 1px rgba(16,24,40,.03);
+  --shadow-2:0 4px 12px -2px rgba(16,24,40,.08), 0 2px 4px -2px rgba(16,24,40,.05);
+  --shadow-3:0 20px 40px -12px rgba(16,24,40,.22), 0 8px 16px -8px rgba(16,24,40,.10);
+  --ring:0 0 0 3px rgba(52,82,217,.28);
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg:#0B0F1A; --surface:#121827; --surface-2:#182033; --surface-3:#202A40;
+  --line:#232D44; --line-strong:#33405E;
+  --ink:#F2F4F8; --ink-2:#B4BDCF; --ink-3:#8590A8;
+  --brand:#7C93FF; --brand-hover:#98A9FF; --brand-soft:#1B2650; --brand-ink:#B3C0FF; --on-brand:#0B0F1A;
+  --ok:#4FD1A0; --ok-soft:#10302A; --warn:#F5B057; --warn-soft:#3A2A10; --bad:#FF8A80; --bad-soft:#3F1B19; --info:#6CC1F2; --info-soft:#12303F;
+  --shadow-1:0 1px 2px rgba(0,0,0,.4); --shadow-2:0 6px 16px -4px rgba(0,0,0,.5); --shadow-3:0 24px 48px -12px rgba(0,0,0,.65);
+  --ring:0 0 0 3px rgba(124,147,255,.35);
+  color-scheme: dark;
+}
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-surface2: var(--surface-2); --color-surface3: var(--surface-3);
+  --color-line: var(--line); --color-line2: var(--line-strong);
+  --color-ink: var(--ink); --color-ink2: var(--ink-2); --color-ink3: var(--ink-3);
+  --color-brand: var(--brand); --color-brandh: var(--brand-hover); --color-brands: var(--brand-soft); --color-brandi: var(--brand-ink); --color-onbrand: var(--on-brand);
+  --color-ok: var(--ok); --color-oks: var(--ok-soft); --color-warn: var(--warn); --color-warns: var(--warn-soft);
+  --color-bad: var(--bad); --color-bads: var(--bad-soft); --color-info: var(--info); --color-infos: var(--info-soft);
+  --shadow-s1: var(--shadow-1); --shadow-s2: var(--shadow-2); --shadow-s3: var(--shadow-3);
+}
+html { font-family: var(--font-sans); font-feature-settings: "cv11","ss01"; -webkit-font-smoothing: antialiased; }
+body { background: var(--bg); color: var(--ink); font-size: 14px; line-height: 1.5; }
+.tnum { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: none; box-shadow: var(--ring); border-radius: 8px; }
+::selection { background: var(--brand-soft); }
+* { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+@keyframes fadeUp { from { opacity:0; transform: translateY(6px);} to {opacity:1; transform:none;} }
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+@keyframes pop { from { opacity:0; transform: scale(.97);} to {opacity:1; transform:none;} }
+@keyframes slideIn { from { transform: translateX(24px); opacity:0;} to { transform:none; opacity:1;} }
+.anim-up { animation: fadeUp .28s cubic-bezier(.2,.7,.2,1) both; }
+.skeleton { position:relative; overflow:hidden; background: var(--surface-3); border-radius: 8px; }
+.skeleton::after { content:""; position:absolute; inset:0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--surface) 70%, transparent), transparent); animation: shimmer 1.4s infinite; }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .001ms !important; transition-duration: .001ms !important; } }
+.maplibregl-ctrl-attrib { font-size: 10px; }

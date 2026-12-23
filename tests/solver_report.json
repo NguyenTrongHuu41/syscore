@@ -1,0 +1,49 @@
+{
+ "mô phỏng nhanh khớp logic.simulate (60 tuyến ngẫu nhiên)": {
+  "ok": true,
+  "info": "sai lệch 0/60; có 19 tuyến phải nghỉ qua đêm"
+ },
+ "ALNS đạt tối ưu tuyệt đối trên 20 bài toán nhỏ (1 xe, 3 đơn)": {
+  "ok": true,
+  "info": "lệch tối đa 0.0000%"
+ },
+ "nghiệm 20 đơn/4 xe: mọi tuyến khả thi, lấy trước giao, mỗi đơn đúng một xe": {
+  "ok": true,
+  "info": "phục vụ 19/20"
+ },
+ "ALNS cải thiện nghiệm dựng đầu": {
+  "ok": true,
+  "info": "56574554 -> 42320294 (25.2%)"
+ },
+ "cải thiện 20 đơn": {
+  "init": 56574553.99760103,
+  "final": 42320293.73187174,
+  "iters": 2303
+ },
+ "ràng buộc xe: đơn quá tải không vào xe nhỏ; tối đa số đơn/xe": {
+  "ok": true,
+  "info": "xe1=2 đơn"
+ },
+ "hiệu năng NFR-004: 50 đơn / 10 xe xong ≤ 300 giây": {
+  "ok": true,
+  "info": "60.0s, 2177 vòng lặp"
+ },
+ "50 đơn / 10 xe: phục vụ đủ và cải thiện so với nghiệm đầu": {
+  "ok": true,
+  "info": "118713401 -> 76701027 (35.4%), dùng 10/10 xe"
+ },
+ "bench_50x10": {
+  "seconds": 60.0,
+  "iters": 2177,
+  "init": 118713401.00578795,
+  "final": 76701026.55750713,
+  "vehicles_used": 10,
+  "unserved": 0
+ },
+ "thiết bị đo": {
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "cpu_count": 12,
+  "python": "3.15.2",
+  "os": "Windows-11-10.0.26300-SP0"
+ }
+}

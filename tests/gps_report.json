@@ -1,0 +1,106 @@
+{
+  "scope": "Loopback, 10.000 đơn, một thiết bị phát lại theo lô, một luồng đọc",
+  "baseline": {
+    "dashboard": {
+      "count": 85,
+      "p95_ms": 135.45
+    },
+    "trips?page=1": {
+      "count": 85,
+      "p95_ms": 99.81
+    },
+    "orders?page=1&page_size=25": {
+      "count": 85,
+      "p95_ms": 122.92
+    }
+  },
+  "runs": [
+    {
+      "target": 100,
+      "seconds": 30,
+      "accepted": 3000,
+      "stored": 3000,
+      "per_second": 100.0,
+      "integrity": true,
+      "reads": {
+        "dashboard": {
+          "count": 90,
+          "p95_ms": 130.91,
+          "limit_ms": 162.54,
+          "within_limit": true
+        },
+        "trips?page=1": {
+          "count": 90,
+          "p95_ms": 84.91,
+          "limit_ms": 119.77,
+          "within_limit": true
+        },
+        "orders?page=1&page_size=25": {
+          "count": 90,
+          "p95_ms": 104.75,
+          "limit_ms": 147.5,
+          "within_limit": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "target": 500,
+      "seconds": 30,
+      "accepted": 15000,
+      "stored": 15000,
+      "per_second": 500.0,
+      "integrity": true,
+      "reads": {
+        "dashboard": {
+          "count": 92,
+          "p95_ms": 110.48,
+          "limit_ms": 162.54,
+          "within_limit": true
+        },
+        "trips?page=1": {
+          "count": 92,
+          "p95_ms": 85.24,
+          "limit_ms": 119.77,
+          "within_limit": true
+        },
+        "orders?page=1&page_size=25": {
+          "count": 92,
+          "p95_ms": 116.98,
+          "limit_ms": 147.5,
+          "within_limit": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "target": 1000,
+      "seconds": 30,
+      "accepted": 30000,
+      "stored": 30000,
+      "per_second": 1000.0,
+      "integrity": true,
+      "reads": {
+        "dashboard": {
+          "count": 85,
+          "p95_ms": 140.28,
+          "limit_ms": 162.54,
+          "within_limit": true
+        },
+        "trips?page=1": {
+          "count": 85,
+          "p95_ms": 109.87,
+          "limit_ms": 119.77,
+          "within_limit": true
+        },
+        "orders?page=1&page_size=25": {
+          "count": 85,
+          "p95_ms": 125.61,
+          "limit_ms": 147.5,
+          "within_limit": true
+        }
+      },
+      "passed": true
+    }
+  ]
+}

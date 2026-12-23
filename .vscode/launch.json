@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Chạy hệ thống (main.py)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "console": "integratedTerminal" },
+    { "name": "Chạy và xóa dữ liệu làm lại", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "args": ["--reset-db"], "console": "integratedTerminal" },
+    { "name": "Kiểm thử đầu-cuối", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "args": ["--test"], "console": "integratedTerminal" }
+  ]
+}

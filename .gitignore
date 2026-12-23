@@ -1,0 +1,30 @@
+﻿# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# Runtime databases, uploads, backups, and generated data
+.data/
+
+# Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node.js dependencies and generated frontend output
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Editor and operating-system files
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

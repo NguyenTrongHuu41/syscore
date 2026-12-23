@@ -1,0 +1,19 @@
+{
+  "name": "vantai-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "dev": "next dev -p 3000", "build": "next build", "start": "next start -p 3000" },
+  "dependencies": {
+    "next": "15.5.9",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "maplibre-gl": "5.6.1",
+    "lucide-react": "0.544.0",
+    "@fontsource-variable/inter": "5.2.8"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.1.13",
+    "@tailwindcss/postcss": "4.1.13",
+    "postcss": "8.5.6"
+  }
+}

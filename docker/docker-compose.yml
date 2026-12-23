@@ -1,0 +1,17 @@
+# Tùy chọn: chạy bằng Docker (cần Docker Desktop). Chạy từ thư mục gốc dự án:
+#   docker compose -f docker/docker-compose.yml up --build
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: app, POSTGRES_PASSWORD: app, POSTGRES_DB: vantai }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U app -d vantai"], interval: 3s, timeout: 3s, retries: 30 }
+  app:
+    build: { context: .., dockerfile: docker/Dockerfile }
+    environment:
+      DATABASE_URL: postgresql://app:app@db:5432/vantai
+      OSRM_URL: https://router.project-osrm.org
+    depends_on: { db: { condition: service_healthy } }
+    volumes: [appdata:/srv/.data]
+    ports: ["8000:8000"]
+volumes: { pgdata: {}, appdata: {} }
